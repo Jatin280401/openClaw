@@ -1,0 +1,27 @@
+{
+  "name": "openclaw-daily-digest",
+  "version": "1.0.0",
+  "description": "A simple OpenClaw project with Daily Digest and Task Manager skills",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "openclaw gateway --port 18789",
+    "dashboard": "openclaw dashboard",
+    "onboard": "openclaw onboard --install-daemon",
+    "doctor": "openclaw doctor",
+    "digest": "node skills/daily-digest/scripts/digest.js",
+    "tasks": "node skills/task-manager/scripts/tasks.js"
+  },
+  "keywords": [
+    "openclaw",
+    "ai-assistant",
+    "daily-digest",
+    "task-manager",
+    "personal-ai"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}

@@ -1,0 +1,38 @@
+{
+    "agent": {
+        "model": "anthropic/claude-sonnet-4-20250514",
+        "thinking": "medium"
+    },
+    "agents": {
+        "defaults": {
+            "workspace": "~/.openclaw/workspace"
+        }
+    },
+    "skills": {
+        "entries": {
+            "daily-digest": {
+                "enabled": true,
+                "env": {
+                    "WEATHER_API_KEY": "YOUR_OPENWEATHERMAP_API_KEY_HERE"
+                },
+                "config": {
+                    "timezone": "Asia/Kolkata",
+                    "weatherCity": "Mumbai",
+                    "morningHour": 8,
+                    "eveningHour": 20
+                }
+            },
+            "task-manager": {
+                "enabled": true,
+                "config": {
+                    "maxTasks": 100,
+                    "defaultPriority": "medium"
+                }
+            }
+        },
+        "load": {
+            "watch": true,
+            "watchDebounceMs": 250
+        }
+    }
+}
