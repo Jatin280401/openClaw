@@ -1,0 +1,2126 @@
+import _frozen_importlib # frozen
+import _imp # builtin
+import '_thread' # <class '_frozen_importlib.BuiltinImporter'>
+import '_warnings' # <class '_frozen_importlib.BuiltinImporter'>
+import '_weakref' # <class '_frozen_importlib.BuiltinImporter'>
+import '_io' # <class '_frozen_importlib.BuiltinImporter'>
+import 'marshal' # <class '_frozen_importlib.BuiltinImporter'>
+import 'posix' # <class '_frozen_importlib.BuiltinImporter'>
+import '_frozen_importlib_external' # <class '_frozen_importlib.FrozenImporter'>
+# installing zipimport hook
+import 'time' # <class '_frozen_importlib.BuiltinImporter'>
+import 'zipimport' # <class '_frozen_importlib.FrozenImporter'>
+# installed zipimport hook
+# /opt/miniconda3/lib/python3.13/encodings/__pycache__/__init__.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/encodings/__init__.py
+# code object from '/opt/miniconda3/lib/python3.13/encodings/__pycache__/__init__.cpython-313.pyc'
+import '_codecs' # <class '_frozen_importlib.BuiltinImporter'>
+import 'codecs' # <class '_frozen_importlib.FrozenImporter'>
+# /opt/miniconda3/lib/python3.13/encodings/__pycache__/aliases.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/encodings/aliases.py
+# code object from '/opt/miniconda3/lib/python3.13/encodings/__pycache__/aliases.cpython-313.pyc'
+import 'encodings.aliases' # <_frozen_importlib_external.SourceFileLoader object at 0x1015fdf90>
+import 'encodings' # <_frozen_importlib_external.SourceFileLoader object at 0x1015792b0>
+# /opt/miniconda3/lib/python3.13/encodings/__pycache__/utf_8.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/encodings/utf_8.py
+# code object from '/opt/miniconda3/lib/python3.13/encodings/__pycache__/utf_8.cpython-313.pyc'
+import 'encodings.utf_8' # <_frozen_importlib_external.SourceFileLoader object at 0x1015fe210>
+import '_signal' # <class '_frozen_importlib.BuiltinImporter'>
+import '_abc' # <class '_frozen_importlib.BuiltinImporter'>
+import 'abc' # <class '_frozen_importlib.FrozenImporter'>
+import 'io' # <class '_frozen_importlib.FrozenImporter'>
+import '_stat' # <class '_frozen_importlib.BuiltinImporter'>
+import 'stat' # <class '_frozen_importlib.FrozenImporter'>
+import '_collections_abc' # <class '_frozen_importlib.FrozenImporter'>
+import 'errno' # <class '_frozen_importlib.BuiltinImporter'>
+import 'genericpath' # <class '_frozen_importlib.FrozenImporter'>
+import 'posixpath' # <class '_frozen_importlib.FrozenImporter'>
+import 'os' # <class '_frozen_importlib.FrozenImporter'>
+import '_sitebuiltins' # <class '_frozen_importlib.FrozenImporter'>
+Processing global site-packages
+Adding directory: '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages'
+Processing user site-packages
+Processing global site-packages
+Adding directory: '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages'
+# /opt/miniconda3/lib/python3.13/__pycache__/sitecustomize.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/sitecustomize.py
+# code object from '/opt/miniconda3/lib/python3.13/__pycache__/sitecustomize.cpython-313.pyc'
+import 'sitecustomize' # <_frozen_importlib_external.SourceFileLoader object at 0x1015ea2c0>
+import 'site' # <class '_frozen_importlib.FrozenImporter'>
+Python 3.13.5 | packaged by Anaconda, Inc. | (main, Jun 12 2025, 11:23:37) [Clang 14.0.6 ] on darwin
+Type "help", "copyright", "credits" or "license" for more information.
+# /opt/miniconda3/lib/python3.13/__pycache__/linecache.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/linecache.py
+# code object from '/opt/miniconda3/lib/python3.13/__pycache__/linecache.cpython-313.pyc'
+import 'linecache' # <_frozen_importlib_external.SourceFileLoader object at 0x1015ea190>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/openclaw/__pycache__/__init__.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/openclaw/__init__.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/openclaw/__pycache__/__init__.cpython-313.pyc'
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/__pycache__/__init__.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/__init__.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/__pycache__/__init__.cpython-313.pyc'
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/__pycache__/client.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/client.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/__pycache__/client.cpython-313.pyc'
+# /opt/miniconda3/lib/python3.13/__pycache__/__future__.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/__future__.py
+# code object from '/opt/miniconda3/lib/python3.13/__pycache__/__future__.cpython-313.pyc'
+import '__future__' # <_frozen_importlib_external.SourceFileLoader object at 0x1017bf450>
+# /opt/miniconda3/lib/python3.13/__pycache__/typing.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/typing.py
+# code object from '/opt/miniconda3/lib/python3.13/__pycache__/typing.cpython-313.pyc'
+# /opt/miniconda3/lib/python3.13/collections/__pycache__/__init__.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/collections/__init__.py
+# code object from '/opt/miniconda3/lib/python3.13/collections/__pycache__/__init__.cpython-313.pyc'
+import 'itertools' # <class '_frozen_importlib.BuiltinImporter'>
+# /opt/miniconda3/lib/python3.13/__pycache__/keyword.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/keyword.py
+# code object from '/opt/miniconda3/lib/python3.13/__pycache__/keyword.cpython-313.pyc'
+import 'keyword' # <_frozen_importlib_external.SourceFileLoader object at 0x10185cc80>
+# /opt/miniconda3/lib/python3.13/__pycache__/operator.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/operator.py
+# code object from '/opt/miniconda3/lib/python3.13/__pycache__/operator.cpython-313.pyc'
+import '_operator' # <class '_frozen_importlib.BuiltinImporter'>
+import 'operator' # <_frozen_importlib_external.SourceFileLoader object at 0x101860c90>
+# /opt/miniconda3/lib/python3.13/__pycache__/reprlib.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/reprlib.py
+# code object from '/opt/miniconda3/lib/python3.13/__pycache__/reprlib.cpython-313.pyc'
+import 'reprlib' # <_frozen_importlib_external.SourceFileLoader object at 0x101860d70>
+import '_collections' # <class '_frozen_importlib.BuiltinImporter'>
+import 'collections' # <_frozen_importlib_external.SourceFileLoader object at 0x1017d19a0>
+# /opt/miniconda3/lib/python3.13/__pycache__/copyreg.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/copyreg.py
+# code object from '/opt/miniconda3/lib/python3.13/__pycache__/copyreg.cpython-313.pyc'
+import 'copyreg' # <_frozen_importlib_external.SourceFileLoader object at 0x1017f8fc0>
+# /opt/miniconda3/lib/python3.13/__pycache__/functools.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/functools.py
+# code object from '/opt/miniconda3/lib/python3.13/__pycache__/functools.cpython-313.pyc'
+import '_functools' # <class '_frozen_importlib.BuiltinImporter'>
+import 'functools' # <_frozen_importlib_external.SourceFileLoader object at 0x10158af90>
+# /opt/miniconda3/lib/python3.13/__pycache__/types.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/types.py
+# code object from '/opt/miniconda3/lib/python3.13/__pycache__/types.cpython-313.pyc'
+import 'types' # <_frozen_importlib_external.SourceFileLoader object at 0x10158b1d0>
+import '_typing' # <class '_frozen_importlib.BuiltinImporter'>
+import 'typing' # <_frozen_importlib_external.SourceFileLoader object at 0x1017bf550>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/__pycache__/__init__.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/__init__.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/__pycache__/__init__.cpython-313.pyc'
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/agent/__pycache__/__init__.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/agent/__init__.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/agent/__pycache__/__init__.cpython-313.pyc'
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/agent/__pycache__/sync.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/agent/sync.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/agent/__pycache__/sync.cpython-313.pyc'
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/agent/__pycache__/async_.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/agent/async_.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/agent/__pycache__/async_.cpython-313.pyc'
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/models/__pycache__/__init__.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/models/__init__.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/models/__pycache__/__init__.cpython-313.pyc'
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/models/__pycache__/base.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/models/base.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/models/__pycache__/base.cpython-313.pyc'
+# /opt/miniconda3/lib/python3.13/re/__pycache__/__init__.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/re/__init__.py
+# code object from '/opt/miniconda3/lib/python3.13/re/__pycache__/__init__.cpython-313.pyc'
+# /opt/miniconda3/lib/python3.13/__pycache__/enum.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/enum.py
+# code object from '/opt/miniconda3/lib/python3.13/__pycache__/enum.cpython-313.pyc'
+import 'enum' # <_frozen_importlib_external.SourceFileLoader object at 0x10185a510>
+# /opt/miniconda3/lib/python3.13/re/__pycache__/_compiler.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/re/_compiler.py
+# code object from '/opt/miniconda3/lib/python3.13/re/__pycache__/_compiler.cpython-313.pyc'
+import '_sre' # <class '_frozen_importlib.BuiltinImporter'>
+# /opt/miniconda3/lib/python3.13/re/__pycache__/_parser.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/re/_parser.py
+# code object from '/opt/miniconda3/lib/python3.13/re/__pycache__/_parser.cpython-313.pyc'
+# /opt/miniconda3/lib/python3.13/re/__pycache__/_constants.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/re/_constants.py
+# code object from '/opt/miniconda3/lib/python3.13/re/__pycache__/_constants.cpython-313.pyc'
+import 're._constants' # <_frozen_importlib_external.SourceFileLoader object at 0x1018b7830>
+import 're._parser' # <_frozen_importlib_external.SourceFileLoader object at 0x1018b7590>
+# /opt/miniconda3/lib/python3.13/re/__pycache__/_casefix.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/re/_casefix.py
+# code object from '/opt/miniconda3/lib/python3.13/re/__pycache__/_casefix.cpython-313.pyc'
+import 're._casefix' # <_frozen_importlib_external.SourceFileLoader object at 0x1018b78f0>
+import 're._compiler' # <_frozen_importlib_external.SourceFileLoader object at 0x10185a900>
+import 're' # <_frozen_importlib_external.SourceFileLoader object at 0x1018cd5d0>
+# /opt/miniconda3/lib/python3.13/urllib/__pycache__/__init__.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/urllib/__init__.py
+# code object from '/opt/miniconda3/lib/python3.13/urllib/__pycache__/__init__.cpython-313.pyc'
+import 'urllib' # <_frozen_importlib_external.SourceFileLoader object at 0x1018b72f0>
+# /opt/miniconda3/lib/python3.13/urllib/__pycache__/parse.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/urllib/parse.py
+# code object from '/opt/miniconda3/lib/python3.13/urllib/__pycache__/parse.cpython-313.pyc'
+# extension module 'math' loaded from '/opt/miniconda3/lib/python3.13/lib-dynload/math.cpython-313-darwin.so'
+# extension module 'math' executed from '/opt/miniconda3/lib/python3.13/lib-dynload/math.cpython-313-darwin.so'
+import 'math' # <_frozen_importlib_external.ExtensionFileLoader object at 0x10187b620>
+# /opt/miniconda3/lib/python3.13/__pycache__/warnings.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/warnings.py
+# code object from '/opt/miniconda3/lib/python3.13/__pycache__/warnings.cpython-313.pyc'
+import 'warnings' # <_frozen_importlib_external.SourceFileLoader object at 0x101938110>
+# /opt/miniconda3/lib/python3.13/__pycache__/ipaddress.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/ipaddress.py
+# code object from '/opt/miniconda3/lib/python3.13/__pycache__/ipaddress.cpython-313.pyc'
+import 'ipaddress' # <_frozen_importlib_external.SourceFileLoader object at 0x101939670>
+import 'urllib.parse' # <_frozen_importlib_external.SourceFileLoader object at 0x1018b76b0>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/__pycache__/__init__.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/__init__.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/__pycache__/__init__.cpython-313.pyc'
+# /opt/miniconda3/lib/python3.13/importlib/__pycache__/__init__.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/importlib/__init__.py
+# code object from '/opt/miniconda3/lib/python3.13/importlib/__pycache__/__init__.cpython-313.pyc'
+import 'importlib' # <_frozen_importlib_external.SourceFileLoader object at 0x10193b0b0>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/__pycache__/_migration.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/_migration.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/__pycache__/_migration.cpython-313.pyc'
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/__pycache__/warnings.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/warnings.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/__pycache__/warnings.cpython-313.pyc'
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/__pycache__/version.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/version.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/__pycache__/version.cpython-313.pyc'
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic_core/__pycache__/__init__.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic_core/__init__.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic_core/__pycache__/__init__.cpython-313.pyc'
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/__pycache__/typing_extensions.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/typing_extensions.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/__pycache__/typing_extensions.cpython-313.pyc'
+# /opt/miniconda3/lib/python3.13/__pycache__/contextlib.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/contextlib.py
+# code object from '/opt/miniconda3/lib/python3.13/__pycache__/contextlib.cpython-313.pyc'
+import 'contextlib' # <_frozen_importlib_external.SourceFileLoader object at 0x101998e30>
+# /opt/miniconda3/lib/python3.13/__pycache__/inspect.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/inspect.py
+# code object from '/opt/miniconda3/lib/python3.13/__pycache__/inspect.cpython-313.pyc'
+# /opt/miniconda3/lib/python3.13/__pycache__/ast.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/ast.py
+# code object from '/opt/miniconda3/lib/python3.13/__pycache__/ast.cpython-313.pyc'
+import '_ast' # <class '_frozen_importlib.BuiltinImporter'>
+import 'ast' # <_frozen_importlib_external.SourceFileLoader object at 0x1019f0fb0>
+# /opt/miniconda3/lib/python3.13/__pycache__/dis.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/dis.py
+# code object from '/opt/miniconda3/lib/python3.13/__pycache__/dis.cpython-313.pyc'
+# /opt/miniconda3/lib/python3.13/__pycache__/opcode.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/opcode.py
+# code object from '/opt/miniconda3/lib/python3.13/__pycache__/opcode.cpython-313.pyc'
+# extension module '_opcode' loaded from '/opt/miniconda3/lib/python3.13/lib-dynload/_opcode.cpython-313-darwin.so'
+# extension module '_opcode' executed from '/opt/miniconda3/lib/python3.13/lib-dynload/_opcode.cpython-313-darwin.so'
+import '_opcode' # <_frozen_importlib_external.ExtensionFileLoader object at 0x1019e1f90>
+# /opt/miniconda3/lib/python3.13/__pycache__/_opcode_metadata.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/_opcode_metadata.py
+# code object from '/opt/miniconda3/lib/python3.13/__pycache__/_opcode_metadata.cpython-313.pyc'
+import '_opcode_metadata' # <_frozen_importlib_external.SourceFileLoader object at 0x101a2f170>
+import 'opcode' # <_frozen_importlib_external.SourceFileLoader object at 0x101a2ed50>
+import 'dis' # <_frozen_importlib_external.SourceFileLoader object at 0x101a2e810>
+import 'importlib.machinery' # <class '_frozen_importlib.FrozenImporter'>
+# /opt/miniconda3/lib/python3.13/__pycache__/tokenize.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/tokenize.py
+# code object from '/opt/miniconda3/lib/python3.13/__pycache__/tokenize.cpython-313.pyc'
+# /opt/miniconda3/lib/python3.13/__pycache__/token.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/token.py
+# code object from '/opt/miniconda3/lib/python3.13/__pycache__/token.cpython-313.pyc'
+import 'token' # <_frozen_importlib_external.SourceFileLoader object at 0x101a2fef0>
+import '_tokenize' # <class '_frozen_importlib.BuiltinImporter'>
+import 'tokenize' # <_frozen_importlib_external.SourceFileLoader object at 0x101a2f830>
+# /opt/miniconda3/lib/python3.13/__pycache__/weakref.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/weakref.py
+# code object from '/opt/miniconda3/lib/python3.13/__pycache__/weakref.cpython-313.pyc'
+# /opt/miniconda3/lib/python3.13/__pycache__/_weakrefset.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/_weakrefset.py
+# code object from '/opt/miniconda3/lib/python3.13/__pycache__/_weakrefset.cpython-313.pyc'
+import '_weakrefset' # <_frozen_importlib_external.SourceFileLoader object at 0x101a90a10>
+import 'weakref' # <_frozen_importlib_external.SourceFileLoader object at 0x101a90350>
+import 'inspect' # <_frozen_importlib_external.SourceFileLoader object at 0x1019f00b0>
+# extension module '_socket' loaded from '/opt/miniconda3/lib/python3.13/lib-dynload/_socket.cpython-313-darwin.so'
+# extension module '_socket' executed from '/opt/miniconda3/lib/python3.13/lib-dynload/_socket.cpython-313-darwin.so'
+import '_socket' # <_frozen_importlib_external.ExtensionFileLoader object at 0x1019e1950>
+import 'typing_extensions' # <_frozen_importlib_external.SourceFileLoader object at 0x101998b30>
+# /opt/miniconda3/lib/python3.13/__pycache__/datetime.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/datetime.py
+# code object from '/opt/miniconda3/lib/python3.13/__pycache__/datetime.cpython-313.pyc'
+# extension module '_datetime' loaded from '/opt/miniconda3/lib/python3.13/lib-dynload/_datetime.cpython-313-darwin.so'
+# extension module '_datetime' executed from '/opt/miniconda3/lib/python3.13/lib-dynload/_datetime.cpython-313-darwin.so'
+import '_datetime' # <_frozen_importlib_external.ExtensionFileLoader object at 0x101906ea0>
+import 'datetime' # <_frozen_importlib_external.SourceFileLoader object at 0x101999190>
+# extension module 'pydantic_core._pydantic_core' loaded from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic_core/_pydantic_core.cpython-313-darwin.so'
+# extension module 'pydantic_core._pydantic_core' executed from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic_core/_pydantic_core.cpython-313-darwin.so'
+import 'pydantic_core._pydantic_core' # <_frozen_importlib_external.ExtensionFileLoader object at 0x101906d70>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic_core/__pycache__/core_schema.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic_core/core_schema.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic_core/__pycache__/core_schema.cpython-313.pyc'
+# /opt/miniconda3/lib/python3.13/__pycache__/decimal.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/decimal.py
+# code object from '/opt/miniconda3/lib/python3.13/__pycache__/decimal.cpython-313.pyc'
+# extension module '_decimal' loaded from '/opt/miniconda3/lib/python3.13/lib-dynload/_decimal.cpython-313-darwin.so'
+# /opt/miniconda3/lib/python3.13/__pycache__/numbers.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/numbers.py
+# code object from '/opt/miniconda3/lib/python3.13/__pycache__/numbers.cpython-313.pyc'
+import 'numbers' # <_frozen_importlib_external.SourceFileLoader object at 0x101a91c70>
+# extension module '_decimal' executed from '/opt/miniconda3/lib/python3.13/lib-dynload/_decimal.cpython-313-darwin.so'
+import '_decimal' # <_frozen_importlib_external.ExtensionFileLoader object at 0x101acd250>
+import 'decimal' # <_frozen_importlib_external.SourceFileLoader object at 0x10199b050>
+import 'pydantic_core.core_schema' # <_frozen_importlib_external.SourceFileLoader object at 0x101998d70>
+import 'pydantic_core' # <_frozen_importlib_external.SourceFileLoader object at 0x1019988f0>
+import 'pydantic.version' # <_frozen_importlib_external.SourceFileLoader object at 0x101998530>
+import 'pydantic.warnings' # <_frozen_importlib_external.SourceFileLoader object at 0x1019983b0>
+import 'pydantic._migration' # <_frozen_importlib_external.SourceFileLoader object at 0x10193b170>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/__pycache__/errors.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/errors.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/__pycache__/errors.cpython-313.pyc'
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/typing_inspection/__pycache__/__init__.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/typing_inspection/__init__.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/typing_inspection/__pycache__/__init__.cpython-313.pyc'
+import 'typing_inspection' # <_frozen_importlib_external.SourceFileLoader object at 0x10199bd70>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/typing_inspection/__pycache__/introspection.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/typing_inspection/introspection.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/typing_inspection/__pycache__/introspection.cpython-313.pyc'
+# /opt/miniconda3/lib/python3.13/__pycache__/dataclasses.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/dataclasses.py
+# code object from '/opt/miniconda3/lib/python3.13/__pycache__/dataclasses.cpython-313.pyc'
+# /opt/miniconda3/lib/python3.13/__pycache__/copy.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/copy.py
+# code object from '/opt/miniconda3/lib/python3.13/__pycache__/copy.cpython-313.pyc'
+import 'copy' # <_frozen_importlib_external.SourceFileLoader object at 0x101a93bf0>
+import 'dataclasses' # <_frozen_importlib_external.SourceFileLoader object at 0x101a92030>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/typing_inspection/__pycache__/typing_objects.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/typing_inspection/typing_objects.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/typing_inspection/__pycache__/typing_objects.cpython-313.pyc'
+# /opt/miniconda3/lib/python3.13/__pycache__/textwrap.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/textwrap.py
+# code object from '/opt/miniconda3/lib/python3.13/__pycache__/textwrap.cpython-313.pyc'
+import 'textwrap' # <_frozen_importlib_external.SourceFileLoader object at 0x10252c5f0>
+import 'typing_inspection.typing_objects' # <_frozen_importlib_external.SourceFileLoader object at 0x101a92990>
+import 'typing_inspection.introspection' # <_frozen_importlib_external.SourceFileLoader object at 0x10199b590>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/_internal/__pycache__/__init__.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/_internal/__init__.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/_internal/__pycache__/__init__.cpython-313.pyc'
+import 'pydantic._internal' # <_frozen_importlib_external.SourceFileLoader object at 0x10252c9b0>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/_internal/__pycache__/_repr.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/_internal/_repr.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/_internal/__pycache__/_repr.cpython-313.pyc'
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/_internal/__pycache__/_typing_extra.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/_internal/_typing_extra.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/_internal/__pycache__/_typing_extra.cpython-313.pyc'
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/_internal/__pycache__/_namespace_utils.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/_internal/_namespace_utils.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/_internal/__pycache__/_namespace_utils.cpython-313.pyc'
+import 'pydantic._internal._namespace_utils' # <_frozen_importlib_external.SourceFileLoader object at 0x10252d1f0>
+import 'pydantic._internal._typing_extra' # <_frozen_importlib_external.SourceFileLoader object at 0x10252cc50>
+import 'pydantic._internal._repr' # <_frozen_importlib_external.SourceFileLoader object at 0x10252ca70>
+import 'pydantic.errors' # <_frozen_importlib_external.SourceFileLoader object at 0x101998350>
+import 'pydantic' # <_frozen_importlib_external.SourceFileLoader object at 0x101938650>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/__pycache__/main.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/main.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/__pycache__/main.cpython-313.pyc'
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/_internal/__pycache__/_config.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/_internal/_config.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/_internal/__pycache__/_config.cpython-313.pyc'
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/__pycache__/aliases.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/aliases.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/__pycache__/aliases.cpython-313.pyc'
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/_internal/__pycache__/_internal_dataclass.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/_internal/_internal_dataclass.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/_internal/__pycache__/_internal_dataclass.cpython-313.pyc'
+import 'pydantic._internal._internal_dataclass' # <_frozen_importlib_external.SourceFileLoader object at 0x10252f590>
+import 'pydantic.aliases' # <_frozen_importlib_external.SourceFileLoader object at 0x10252f290>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/__pycache__/config.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/config.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/__pycache__/config.cpython-313.pyc'
+import 'pydantic.config' # <_frozen_importlib_external.SourceFileLoader object at 0x10252f7d0>
+import 'pydantic._internal._config' # <_frozen_importlib_external.SourceFileLoader object at 0x10252ce90>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/_internal/__pycache__/_decorators.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/_internal/_decorators.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/_internal/__pycache__/_decorators.cpython-313.pyc'
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/_internal/__pycache__/_core_utils.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/_internal/_core_utils.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/_internal/__pycache__/_core_utils.cpython-313.pyc'
+import 'pydantic._internal._core_utils' # <_frozen_importlib_external.SourceFileLoader object at 0x10252fd10>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/_internal/__pycache__/_utils.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/_internal/_utils.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/_internal/__pycache__/_utils.cpython-313.pyc'
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/_internal/__pycache__/_import_utils.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/_internal/_import_utils.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/_internal/__pycache__/_import_utils.cpython-313.pyc'
+import 'pydantic._internal._import_utils' # <_frozen_importlib_external.SourceFileLoader object at 0x102591190>
+import 'pydantic._internal._utils' # <_frozen_importlib_external.SourceFileLoader object at 0x102590b90>
+import 'pydantic._internal._decorators' # <_frozen_importlib_external.SourceFileLoader object at 0x10252f1d0>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/_internal/__pycache__/_fields.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/_internal/_fields.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/_internal/__pycache__/_fields.cpython-313.pyc'
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/_internal/__pycache__/_generics.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/_internal/_generics.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/_internal/__pycache__/_generics.cpython-313.pyc'
+# /opt/miniconda3/lib/python3.13/__pycache__/contextvars.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/contextvars.py
+# code object from '/opt/miniconda3/lib/python3.13/__pycache__/contextvars.cpython-313.pyc'
+# extension module '_contextvars' loaded from '/opt/miniconda3/lib/python3.13/lib-dynload/_contextvars.cpython-313-darwin.so'
+# extension module '_contextvars' executed from '/opt/miniconda3/lib/python3.13/lib-dynload/_contextvars.cpython-313-darwin.so'
+import '_contextvars' # <_frozen_importlib_external.ExtensionFileLoader object at 0x101a9e580>
+import 'contextvars' # <_frozen_importlib_external.SourceFileLoader object at 0x102592870>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/_internal/__pycache__/_forward_ref.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/_internal/_forward_ref.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/_internal/__pycache__/_forward_ref.cpython-313.pyc'
+import 'pydantic._internal._forward_ref' # <_frozen_importlib_external.SourceFileLoader object at 0x102592b10>
+import 'pydantic._internal._generics' # <_frozen_importlib_external.SourceFileLoader object at 0x102592570>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/_internal/__pycache__/_docs_extraction.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/_internal/_docs_extraction.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/_internal/__pycache__/_docs_extraction.cpython-313.pyc'
+import 'pydantic._internal._docs_extraction' # <_frozen_importlib_external.SourceFileLoader object at 0x102592750>
+import 'pydantic._internal._fields' # <_frozen_importlib_external.SourceFileLoader object at 0x10252f050>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/_internal/__pycache__/_mock_val_ser.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/_internal/_mock_val_ser.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/_internal/__pycache__/_mock_val_ser.cpython-313.pyc'
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/plugin/__pycache__/__init__.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/plugin/__init__.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/plugin/__pycache__/__init__.cpython-313.pyc'
+import 'pydantic.plugin' # <_frozen_importlib_external.SourceFileLoader object at 0x102593350>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/plugin/__pycache__/_schema_validator.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/plugin/_schema_validator.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/plugin/__pycache__/_schema_validator.cpython-313.pyc'
+import 'pydantic.plugin._schema_validator' # <_frozen_importlib_external.SourceFileLoader object at 0x102593290>
+import 'pydantic._internal._mock_val_ser' # <_frozen_importlib_external.SourceFileLoader object at 0x102591f10>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/_internal/__pycache__/_model_construction.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/_internal/_model_construction.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/_internal/__pycache__/_model_construction.cpython-313.pyc'
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/_internal/__pycache__/_generate_schema.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/_internal/_generate_schema.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/_internal/__pycache__/_generate_schema.cpython-313.pyc'
+# /opt/miniconda3/lib/python3.13/pathlib/__pycache__/__init__.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/pathlib/__init__.py
+# code object from '/opt/miniconda3/lib/python3.13/pathlib/__pycache__/__init__.cpython-313.pyc'
+# /opt/miniconda3/lib/python3.13/pathlib/__pycache__/_abc.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/pathlib/_abc.py
+# code object from '/opt/miniconda3/lib/python3.13/pathlib/__pycache__/_abc.cpython-313.pyc'
+# /opt/miniconda3/lib/python3.13/__pycache__/glob.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/glob.py
+# code object from '/opt/miniconda3/lib/python3.13/__pycache__/glob.cpython-313.pyc'
+# /opt/miniconda3/lib/python3.13/__pycache__/fnmatch.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/fnmatch.py
+# code object from '/opt/miniconda3/lib/python3.13/__pycache__/fnmatch.cpython-313.pyc'
+import 'fnmatch' # <_frozen_importlib_external.SourceFileLoader object at 0x1026112b0>
+import 'glob' # <_frozen_importlib_external.SourceFileLoader object at 0x1026102f0>
+import 'pathlib._abc' # <_frozen_importlib_external.SourceFileLoader object at 0x1025d2990>
+# /opt/miniconda3/lib/python3.13/pathlib/__pycache__/_local.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/pathlib/_local.py
+# code object from '/opt/miniconda3/lib/python3.13/pathlib/__pycache__/_local.cpython-313.pyc'
+import 'ntpath' # <class '_frozen_importlib.FrozenImporter'>
+import 'pwd' # <class '_frozen_importlib.BuiltinImporter'>
+# extension module 'grp' loaded from '/opt/miniconda3/lib/python3.13/lib-dynload/grp.cpython-313-darwin.so'
+# extension module 'grp' executed from '/opt/miniconda3/lib/python3.13/lib-dynload/grp.cpython-313-darwin.so'
+import 'grp' # <_frozen_importlib_external.ExtensionFileLoader object at 0x10260c9e0>
+import 'pathlib._local' # <_frozen_importlib_external.SourceFileLoader object at 0x102611c10>
+import 'pathlib' # <_frozen_importlib_external.SourceFileLoader object at 0x1025d1730>
+# /opt/miniconda3/lib/python3.13/__pycache__/fractions.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/fractions.py
+# code object from '/opt/miniconda3/lib/python3.13/__pycache__/fractions.cpython-313.pyc'
+import 'fractions' # <_frozen_importlib_external.SourceFileLoader object at 0x102612390>
+# /opt/miniconda3/lib/python3.13/__pycache__/uuid.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/uuid.py
+# code object from '/opt/miniconda3/lib/python3.13/__pycache__/uuid.cpython-313.pyc'
+# extension module '_uuid' loaded from '/opt/miniconda3/lib/python3.13/lib-dynload/_uuid.cpython-313-darwin.so'
+# extension module '_uuid' executed from '/opt/miniconda3/lib/python3.13/lib-dynload/_uuid.cpython-313-darwin.so'
+import '_uuid' # <_frozen_importlib_external.ExtensionFileLoader object at 0x102668550>
+import 'uuid' # <_frozen_importlib_external.SourceFileLoader object at 0x102613950>
+# /opt/miniconda3/lib/python3.13/zoneinfo/__pycache__/__init__.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/zoneinfo/__init__.py
+# code object from '/opt/miniconda3/lib/python3.13/zoneinfo/__pycache__/__init__.cpython-313.pyc'
+# /opt/miniconda3/lib/python3.13/zoneinfo/__pycache__/_tzpath.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/zoneinfo/_tzpath.py
+# code object from '/opt/miniconda3/lib/python3.13/zoneinfo/__pycache__/_tzpath.cpython-313.pyc'
+# /opt/miniconda3/lib/python3.13/sysconfig/__pycache__/__init__.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/sysconfig/__init__.py
+# code object from '/opt/miniconda3/lib/python3.13/sysconfig/__pycache__/__init__.cpython-313.pyc'
+# /opt/miniconda3/lib/python3.13/__pycache__/threading.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/threading.py
+# code object from '/opt/miniconda3/lib/python3.13/__pycache__/threading.cpython-313.pyc'
+import 'threading' # <_frozen_importlib_external.SourceFileLoader object at 0x10266d3d0>
+import 'sysconfig' # <_frozen_importlib_external.SourceFileLoader object at 0x10266cc50>
+# /opt/miniconda3/lib/python3.13/__pycache__/_sysconfigdata__darwin_darwin.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/_sysconfigdata__darwin_darwin.py
+# code object from '/opt/miniconda3/lib/python3.13/__pycache__/_sysconfigdata__darwin_darwin.cpython-313.pyc'
+import '_sysconfigdata__darwin_darwin' # <_frozen_importlib_external.SourceFileLoader object at 0x10266e570>
+# /opt/miniconda3/lib/python3.13/__pycache__/_osx_support.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/_osx_support.py
+# code object from '/opt/miniconda3/lib/python3.13/__pycache__/_osx_support.cpython-313.pyc'
+import '_osx_support' # <_frozen_importlib_external.SourceFileLoader object at 0x10266ed50>
+import 'zoneinfo._tzpath' # <_frozen_importlib_external.SourceFileLoader object at 0x10266c6b0>
+# /opt/miniconda3/lib/python3.13/zoneinfo/__pycache__/_common.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/zoneinfo/_common.py
+# code object from '/opt/miniconda3/lib/python3.13/zoneinfo/__pycache__/_common.cpython-313.pyc'
+# /opt/miniconda3/lib/python3.13/__pycache__/struct.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/struct.py
+# code object from '/opt/miniconda3/lib/python3.13/__pycache__/struct.cpython-313.pyc'
+# extension module '_struct' loaded from '/opt/miniconda3/lib/python3.13/lib-dynload/_struct.cpython-313-darwin.so'
+# extension module '_struct' executed from '/opt/miniconda3/lib/python3.13/lib-dynload/_struct.cpython-313-darwin.so'
+import '_struct' # <_frozen_importlib_external.ExtensionFileLoader object at 0x102669b50>
+import 'struct' # <_frozen_importlib_external.SourceFileLoader object at 0x10266f6b0>
+import 'zoneinfo._common' # <_frozen_importlib_external.SourceFileLoader object at 0x10266ecf0>
+# extension module '_zoneinfo' loaded from '/opt/miniconda3/lib/python3.13/lib-dynload/_zoneinfo.cpython-313-darwin.so'
+# extension module '_zoneinfo' executed from '/opt/miniconda3/lib/python3.13/lib-dynload/_zoneinfo.cpython-313-darwin.so'
+import '_zoneinfo' # <_frozen_importlib_external.ExtensionFileLoader object at 0x102636e40>
+import 'zoneinfo' # <_frozen_importlib_external.SourceFileLoader object at 0x102613cb0>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/__pycache__/annotated_handlers.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/annotated_handlers.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/__pycache__/annotated_handlers.cpython-313.pyc'
+import 'pydantic.annotated_handlers' # <_frozen_importlib_external.SourceFileLoader object at 0x10266c590>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/__pycache__/functional_validators.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/functional_validators.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/__pycache__/functional_validators.cpython-313.pyc'
+import 'pydantic.functional_validators' # <_frozen_importlib_external.SourceFileLoader object at 0x10266fad0>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/__pycache__/json_schema.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/json_schema.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/__pycache__/json_schema.cpython-313.pyc'
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/_internal/__pycache__/_core_metadata.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/_internal/_core_metadata.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/_internal/__pycache__/_core_metadata.cpython-313.pyc'
+import 'pydantic._internal._core_metadata' # <_frozen_importlib_external.SourceFileLoader object at 0x1026bc170>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/_internal/__pycache__/_schema_generation_shared.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/_internal/_schema_generation_shared.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/_internal/__pycache__/_schema_generation_shared.cpython-313.pyc'
+import 'pydantic._internal._schema_generation_shared' # <_frozen_importlib_external.SourceFileLoader object at 0x1026bf230>
+import 'pydantic.json_schema' # <_frozen_importlib_external.SourceFileLoader object at 0x10266fc50>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/_internal/__pycache__/_discriminated_union.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/_internal/_discriminated_union.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/_internal/__pycache__/_discriminated_union.cpython-313.pyc'
+import 'pydantic._internal._discriminated_union' # <_frozen_importlib_external.SourceFileLoader object at 0x1026bf470>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/_internal/__pycache__/_known_annotated_metadata.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/_internal/_known_annotated_metadata.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/_internal/__pycache__/_known_annotated_metadata.cpython-313.pyc'
+import 'pydantic._internal._known_annotated_metadata' # <_frozen_importlib_external.SourceFileLoader object at 0x1027144d0>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/_internal/__pycache__/_schema_gather.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/_internal/_schema_gather.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/_internal/__pycache__/_schema_gather.cpython-313.pyc'
+import 'pydantic._internal._schema_gather' # <_frozen_importlib_external.SourceFileLoader object at 0x102714950>
+import 'pydantic._internal._generate_schema' # <_frozen_importlib_external.SourceFileLoader object at 0x1025d0170>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/_internal/__pycache__/_signature.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/_internal/_signature.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/_internal/__pycache__/_signature.cpython-313.pyc'
+import 'pydantic._internal._signature' # <_frozen_importlib_external.SourceFileLoader object at 0x102714f50>
+import 'pydantic._internal._model_construction' # <_frozen_importlib_external.SourceFileLoader object at 0x102593ef0>
+import 'pydantic.main' # <_frozen_importlib_external.SourceFileLoader object at 0x10193aff0>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/__pycache__/fields.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/fields.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/__pycache__/fields.cpython-313.pyc'
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/annotated_types/__pycache__/__init__.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/annotated_types/__init__.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/annotated_types/__pycache__/__init__.cpython-313.pyc'
+import 'annotated_types' # <_frozen_importlib_external.SourceFileLoader object at 0x102715d90>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/_internal/__pycache__/_validators.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/_internal/_validators.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/_internal/__pycache__/_validators.cpython-313.pyc'
+import 'pydantic._internal._validators' # <_frozen_importlib_external.SourceFileLoader object at 0x102717a70>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/__pycache__/types.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/types.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/__pycache__/types.cpython-313.pyc'
+# /opt/miniconda3/lib/python3.13/__pycache__/base64.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/base64.py
+# code object from '/opt/miniconda3/lib/python3.13/__pycache__/base64.cpython-313.pyc'
+# extension module 'binascii' loaded from '/opt/miniconda3/lib/python3.13/lib-dynload/binascii.cpython-313-darwin.so'
+# extension module 'binascii' executed from '/opt/miniconda3/lib/python3.13/lib-dynload/binascii.cpython-313-darwin.so'
+import 'binascii' # <_frozen_importlib_external.ExtensionFileLoader object at 0x102702120>
+import 'base64' # <_frozen_importlib_external.SourceFileLoader object at 0x10277c350>
+import 'pydantic.types' # <_frozen_importlib_external.SourceFileLoader object at 0x10277c2f0>
+import 'pydantic.fields' # <_frozen_importlib_external.SourceFileLoader object at 0x10252d370>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/plugin/__pycache__/_loader.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/plugin/_loader.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pydantic/plugin/__pycache__/_loader.cpython-313.pyc'
+# /opt/miniconda3/lib/python3.13/importlib/metadata/__pycache__/__init__.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/importlib/metadata/__init__.py
+# code object from '/opt/miniconda3/lib/python3.13/importlib/metadata/__pycache__/__init__.cpython-313.pyc'
+# /opt/miniconda3/lib/python3.13/json/__pycache__/__init__.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/json/__init__.py
+# code object from '/opt/miniconda3/lib/python3.13/json/__pycache__/__init__.cpython-313.pyc'
+# /opt/miniconda3/lib/python3.13/json/__pycache__/decoder.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/json/decoder.py
+# code object from '/opt/miniconda3/lib/python3.13/json/__pycache__/decoder.cpython-313.pyc'
+# /opt/miniconda3/lib/python3.13/json/__pycache__/scanner.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/json/scanner.py
+# code object from '/opt/miniconda3/lib/python3.13/json/__pycache__/scanner.cpython-313.pyc'
+# extension module '_json' loaded from '/opt/miniconda3/lib/python3.13/lib-dynload/_json.cpython-313-darwin.so'
+# extension module '_json' executed from '/opt/miniconda3/lib/python3.13/lib-dynload/_json.cpython-313-darwin.so'
+import '_json' # <_frozen_importlib_external.ExtensionFileLoader object at 0x1027e0050>
+import 'json.scanner' # <_frozen_importlib_external.SourceFileLoader object at 0x1027d57f0>
+import 'json.decoder' # <_frozen_importlib_external.SourceFileLoader object at 0x1027d4ad0>
+# /opt/miniconda3/lib/python3.13/json/__pycache__/encoder.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/json/encoder.py
+# code object from '/opt/miniconda3/lib/python3.13/json/__pycache__/encoder.cpython-313.pyc'
+import 'json.encoder' # <_frozen_importlib_external.SourceFileLoader object at 0x1027d5730>
+import 'json' # <_frozen_importlib_external.SourceFileLoader object at 0x1027d4350>
+# /opt/miniconda3/lib/python3.13/email/__pycache__/__init__.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/email/__init__.py
+# code object from '/opt/miniconda3/lib/python3.13/email/__pycache__/__init__.cpython-313.pyc'
+import 'email' # <_frozen_importlib_external.SourceFileLoader object at 0x1027d4890>
+# /opt/miniconda3/lib/python3.13/zipfile/__pycache__/__init__.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/zipfile/__init__.py
+# code object from '/opt/miniconda3/lib/python3.13/zipfile/__pycache__/__init__.cpython-313.pyc'
+# /opt/miniconda3/lib/python3.13/importlib/__pycache__/_abc.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/importlib/_abc.py
+# code object from '/opt/miniconda3/lib/python3.13/importlib/__pycache__/_abc.cpython-313.pyc'
+import 'importlib._abc' # <_frozen_importlib_external.SourceFileLoader object at 0x104020170>
+import 'importlib.util' # <class '_frozen_importlib.FrozenImporter'>
+# /opt/miniconda3/lib/python3.13/__pycache__/shutil.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/shutil.py
+# code object from '/opt/miniconda3/lib/python3.13/__pycache__/shutil.cpython-313.pyc'
+# extension module 'zlib' loaded from '/opt/miniconda3/lib/python3.13/lib-dynload/zlib.cpython-313-darwin.so'
+# extension module 'zlib' executed from '/opt/miniconda3/lib/python3.13/lib-dynload/zlib.cpython-313-darwin.so'
+import 'zlib' # <_frozen_importlib_external.ExtensionFileLoader object at 0x1027e20b0>
+# /opt/miniconda3/lib/python3.13/__pycache__/bz2.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/bz2.py
+# code object from '/opt/miniconda3/lib/python3.13/__pycache__/bz2.cpython-313.pyc'
+# /opt/miniconda3/lib/python3.13/__pycache__/_compression.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/_compression.py
+# code object from '/opt/miniconda3/lib/python3.13/__pycache__/_compression.cpython-313.pyc'
+import '_compression' # <_frozen_importlib_external.SourceFileLoader object at 0x104021970>
+# extension module '_bz2' loaded from '/opt/miniconda3/lib/python3.13/lib-dynload/_bz2.cpython-313-darwin.so'
+# extension module '_bz2' executed from '/opt/miniconda3/lib/python3.13/lib-dynload/_bz2.cpython-313-darwin.so'
+import '_bz2' # <_frozen_importlib_external.ExtensionFileLoader object at 0x1027da680>
+import 'bz2' # <_frozen_importlib_external.SourceFileLoader object at 0x104020d10>
+# /opt/miniconda3/lib/python3.13/__pycache__/lzma.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/lzma.py
+# code object from '/opt/miniconda3/lib/python3.13/__pycache__/lzma.cpython-313.pyc'
+# extension module '_lzma' loaded from '/opt/miniconda3/lib/python3.13/lib-dynload/_lzma.cpython-313-darwin.so'
+# extension module '_lzma' executed from '/opt/miniconda3/lib/python3.13/lib-dynload/_lzma.cpython-313-darwin.so'
+import '_lzma' # <_frozen_importlib_external.ExtensionFileLoader object at 0x1040144d0>
+import 'lzma' # <_frozen_importlib_external.SourceFileLoader object at 0x104021cd0>
+import 'shutil' # <_frozen_importlib_external.SourceFileLoader object at 0x1040203b0>
+# /opt/miniconda3/lib/python3.13/zipfile/_path/__pycache__/__init__.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/zipfile/_path/__init__.py
+# code object from '/opt/miniconda3/lib/python3.13/zipfile/_path/__pycache__/__init__.cpython-313.pyc'
+# /opt/miniconda3/lib/python3.13/zipfile/_path/__pycache__/glob.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/zipfile/_path/glob.py
+# code object from '/opt/miniconda3/lib/python3.13/zipfile/_path/__pycache__/glob.cpython-313.pyc'
+import 'zipfile._path.glob' # <_frozen_importlib_external.SourceFileLoader object at 0x104022870>
+import 'zipfile._path' # <_frozen_importlib_external.SourceFileLoader object at 0x1040226f0>
+import 'zipfile' # <_frozen_importlib_external.SourceFileLoader object at 0x1027d59d0>
+# /opt/miniconda3/lib/python3.13/importlib/metadata/__pycache__/_meta.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/importlib/metadata/_meta.py
+# code object from '/opt/miniconda3/lib/python3.13/importlib/metadata/__pycache__/_meta.cpython-313.pyc'
+import 'importlib.metadata._meta' # <_frozen_importlib_external.SourceFileLoader object at 0x1027d7e90>
+# /opt/miniconda3/lib/python3.13/importlib/metadata/__pycache__/_collections.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/importlib/metadata/_collections.py
+# code object from '/opt/miniconda3/lib/python3.13/importlib/metadata/__pycache__/_collections.cpython-313.pyc'
+import 'importlib.metadata._collections' # <_frozen_importlib_external.SourceFileLoader object at 0x104023530>
+# /opt/miniconda3/lib/python3.13/importlib/metadata/__pycache__/_functools.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/importlib/metadata/_functools.py
+# code object from '/opt/miniconda3/lib/python3.13/importlib/metadata/__pycache__/_functools.cpython-313.pyc'
+import 'importlib.metadata._functools' # <_frozen_importlib_external.SourceFileLoader object at 0x1040237d0>
+# /opt/miniconda3/lib/python3.13/importlib/metadata/__pycache__/_itertools.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/importlib/metadata/_itertools.py
+# code object from '/opt/miniconda3/lib/python3.13/importlib/metadata/__pycache__/_itertools.cpython-313.pyc'
+import 'importlib.metadata._itertools' # <_frozen_importlib_external.SourceFileLoader object at 0x104023950>
+# /opt/miniconda3/lib/python3.13/importlib/__pycache__/abc.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/importlib/abc.py
+# code object from '/opt/miniconda3/lib/python3.13/importlib/__pycache__/abc.cpython-313.pyc'
+# /opt/miniconda3/lib/python3.13/importlib/resources/__pycache__/__init__.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/importlib/resources/__init__.py
+# code object from '/opt/miniconda3/lib/python3.13/importlib/resources/__pycache__/__init__.cpython-313.pyc'
+# /opt/miniconda3/lib/python3.13/importlib/resources/__pycache__/_common.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/importlib/resources/_common.py
+# code object from '/opt/miniconda3/lib/python3.13/importlib/resources/__pycache__/_common.cpython-313.pyc'
+# /opt/miniconda3/lib/python3.13/__pycache__/tempfile.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/tempfile.py
+# code object from '/opt/miniconda3/lib/python3.13/__pycache__/tempfile.cpython-313.pyc'
+# /opt/miniconda3/lib/python3.13/__pycache__/random.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/random.py
+# code object from '/opt/miniconda3/lib/python3.13/__pycache__/random.cpython-313.pyc'
+# /opt/miniconda3/lib/python3.13/__pycache__/bisect.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/bisect.py
+# code object from '/opt/miniconda3/lib/python3.13/__pycache__/bisect.cpython-313.pyc'
+# extension module '_bisect' loaded from '/opt/miniconda3/lib/python3.13/lib-dynload/_bisect.cpython-313-darwin.so'
+# extension module '_bisect' executed from '/opt/miniconda3/lib/python3.13/lib-dynload/_bisect.cpython-313-darwin.so'
+import '_bisect' # <_frozen_importlib_external.ExtensionFileLoader object at 0x1040153d0>
+import 'bisect' # <_frozen_importlib_external.SourceFileLoader object at 0x104061190>
+# extension module '_random' loaded from '/opt/miniconda3/lib/python3.13/lib-dynload/_random.cpython-313-darwin.so'
+# extension module '_random' executed from '/opt/miniconda3/lib/python3.13/lib-dynload/_random.cpython-313-darwin.so'
+import '_random' # <_frozen_importlib_external.ExtensionFileLoader object at 0x10408c100>
+import 'random' # <_frozen_importlib_external.SourceFileLoader object at 0x104060a70>
+import 'tempfile' # <_frozen_importlib_external.SourceFileLoader object at 0x1040606b0>
+# /opt/miniconda3/lib/python3.13/importlib/resources/__pycache__/abc.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/importlib/resources/abc.py
+# code object from '/opt/miniconda3/lib/python3.13/importlib/resources/__pycache__/abc.cpython-313.pyc'
+import 'importlib.resources.abc' # <_frozen_importlib_external.SourceFileLoader object at 0x104060f50>
+import 'importlib.resources._common' # <_frozen_importlib_external.SourceFileLoader object at 0x104060170>
+# /opt/miniconda3/lib/python3.13/importlib/resources/__pycache__/_functional.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/importlib/resources/_functional.py
+# code object from '/opt/miniconda3/lib/python3.13/importlib/resources/__pycache__/_functional.cpython-313.pyc'
+import 'importlib.resources._functional' # <_frozen_importlib_external.SourceFileLoader object at 0x104061f10>
+import 'importlib.resources' # <_frozen_importlib_external.SourceFileLoader object at 0x104023f50>
+import 'importlib.abc' # <_frozen_importlib_external.SourceFileLoader object at 0x104023ad0>
+import 'importlib.metadata' # <_frozen_importlib_external.SourceFileLoader object at 0x1027d4170>
+import 'pydantic.plugin._loader' # <_frozen_importlib_external.SourceFileLoader object at 0x10277dd30>
+import 'cmdop.models.base' # <_frozen_importlib_external.SourceFileLoader object at 0x1018cd4d0>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/models/__pycache__/agent.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/models/agent.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/models/__pycache__/agent.cpython-313.pyc'
+import 'cmdop.models.agent' # <_frozen_importlib_external.SourceFileLoader object at 0x104062510>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/models/__pycache__/config.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/models/config.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/models/__pycache__/config.cpython-313.pyc'
+import 'cmdop.models.config' # <_frozen_importlib_external.SourceFileLoader object at 0x104062750>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/models/__pycache__/extract.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/models/extract.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/models/__pycache__/extract.cpython-313.pyc'
+import 'cmdop.models.extract' # <_frozen_importlib_external.SourceFileLoader object at 0x1040635f0>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/models/__pycache__/files.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/models/files.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/models/__pycache__/files.cpython-313.pyc'
+import 'cmdop.models.files' # <_frozen_importlib_external.SourceFileLoader object at 0x104063e90>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/models/__pycache__/terminal.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/models/terminal.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/models/__pycache__/terminal.cpython-313.pyc'
+import 'cmdop.models.terminal' # <_frozen_importlib_external.SourceFileLoader object at 0x1040e42f0>
+import 'cmdop.models' # <_frozen_importlib_external.SourceFileLoader object at 0x1018a80e0>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/__pycache__/base.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/base.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/__pycache__/base.cpython-313.pyc'
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/__pycache__/exceptions.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/exceptions.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/__pycache__/exceptions.cpython-313.pyc'
+import 'cmdop.exceptions' # <_frozen_importlib_external.SourceFileLoader object at 0x1040e4b90>
+import 'cmdop.services.base' # <_frozen_importlib_external.SourceFileLoader object at 0x1018b50d0>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/agent/__pycache__/base.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/agent/base.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/agent/__pycache__/base.cpython-313.pyc'
+import 'cmdop.services.agent.base' # <_frozen_importlib_external.SourceFileLoader object at 0x1040e4a10>
+import 'cmdop.services.agent.async_' # <_frozen_importlib_external.SourceFileLoader object at 0x1018d85f0>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/__pycache__/_sync_wrapper.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/_sync_wrapper.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/__pycache__/_sync_wrapper.cpython-313.pyc'
+# /opt/miniconda3/lib/python3.13/asyncio/__pycache__/__init__.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/asyncio/__init__.py
+# code object from '/opt/miniconda3/lib/python3.13/asyncio/__pycache__/__init__.cpython-313.pyc'
+# /opt/miniconda3/lib/python3.13/asyncio/__pycache__/base_events.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/asyncio/base_events.py
+# code object from '/opt/miniconda3/lib/python3.13/asyncio/__pycache__/base_events.cpython-313.pyc'
+# /opt/miniconda3/lib/python3.13/concurrent/__pycache__/__init__.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/concurrent/__init__.py
+# code object from '/opt/miniconda3/lib/python3.13/concurrent/__pycache__/__init__.cpython-313.pyc'
+import 'concurrent' # <_frozen_importlib_external.SourceFileLoader object at 0x1041586b0>
+# /opt/miniconda3/lib/python3.13/concurrent/futures/__pycache__/__init__.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/concurrent/futures/__init__.py
+# code object from '/opt/miniconda3/lib/python3.13/concurrent/futures/__pycache__/__init__.cpython-313.pyc'
+# /opt/miniconda3/lib/python3.13/concurrent/futures/__pycache__/_base.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/concurrent/futures/_base.py
+# code object from '/opt/miniconda3/lib/python3.13/concurrent/futures/__pycache__/_base.cpython-313.pyc'
+# /opt/miniconda3/lib/python3.13/logging/__pycache__/__init__.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/logging/__init__.py
+# code object from '/opt/miniconda3/lib/python3.13/logging/__pycache__/__init__.cpython-313.pyc'
+# /opt/miniconda3/lib/python3.13/__pycache__/traceback.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/traceback.py
+# code object from '/opt/miniconda3/lib/python3.13/__pycache__/traceback.cpython-313.pyc'
+# /opt/miniconda3/lib/python3.13/__pycache__/_colorize.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/_colorize.py
+# code object from '/opt/miniconda3/lib/python3.13/__pycache__/_colorize.cpython-313.pyc'
+import '_colorize' # <_frozen_importlib_external.SourceFileLoader object at 0x10418cd10>
+import 'traceback' # <_frozen_importlib_external.SourceFileLoader object at 0x10415ab10>
+# /opt/miniconda3/lib/python3.13/__pycache__/string.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/string.py
+# code object from '/opt/miniconda3/lib/python3.13/__pycache__/string.cpython-313.pyc'
+import '_string' # <class '_frozen_importlib.BuiltinImporter'>
+import 'string' # <_frozen_importlib_external.SourceFileLoader object at 0x10418dbb0>
+import 'atexit' # <class '_frozen_importlib.BuiltinImporter'>
+import 'logging' # <_frozen_importlib_external.SourceFileLoader object at 0x104159730>
+import 'concurrent.futures._base' # <_frozen_importlib_external.SourceFileLoader object at 0x1041594f0>
+import 'concurrent.futures' # <_frozen_importlib_external.SourceFileLoader object at 0x104159370>
+# /opt/miniconda3/lib/python3.13/__pycache__/heapq.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/heapq.py
+# code object from '/opt/miniconda3/lib/python3.13/__pycache__/heapq.cpython-313.pyc'
+# extension module '_heapq' loaded from '/opt/miniconda3/lib/python3.13/lib-dynload/_heapq.cpython-313-darwin.so'
+# extension module '_heapq' executed from '/opt/miniconda3/lib/python3.13/lib-dynload/_heapq.cpython-313-darwin.so'
+import '_heapq' # <_frozen_importlib_external.ExtensionFileLoader object at 0x10408e410>
+import 'heapq' # <_frozen_importlib_external.SourceFileLoader object at 0x104159490>
+# /opt/miniconda3/lib/python3.13/__pycache__/socket.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/socket.py
+# code object from '/opt/miniconda3/lib/python3.13/__pycache__/socket.cpython-313.pyc'
+# /opt/miniconda3/lib/python3.13/__pycache__/selectors.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/selectors.py
+# code object from '/opt/miniconda3/lib/python3.13/__pycache__/selectors.cpython-313.pyc'
+# extension module 'select' loaded from '/opt/miniconda3/lib/python3.13/lib-dynload/select.cpython-313-darwin.so'
+# extension module 'select' executed from '/opt/miniconda3/lib/python3.13/lib-dynload/select.cpython-313-darwin.so'
+import 'select' # <_frozen_importlib_external.ExtensionFileLoader object at 0x1041b8d70>
+import 'selectors' # <_frozen_importlib_external.SourceFileLoader object at 0x10418e630>
+# extension module 'array' loaded from '/opt/miniconda3/lib/python3.13/lib-dynload/array.cpython-313-darwin.so'
+# extension module 'array' executed from '/opt/miniconda3/lib/python3.13/lib-dynload/array.cpython-313-darwin.so'
+import 'array' # <_frozen_importlib_external.ExtensionFileLoader object at 0x1041d6d50>
+import 'socket' # <_frozen_importlib_external.SourceFileLoader object at 0x1041597f0>
+# /opt/miniconda3/lib/python3.13/__pycache__/subprocess.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/subprocess.py
+# code object from '/opt/miniconda3/lib/python3.13/__pycache__/subprocess.cpython-313.pyc'
+# /opt/miniconda3/lib/python3.13/__pycache__/locale.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/locale.py
+# code object from '/opt/miniconda3/lib/python3.13/__pycache__/locale.cpython-313.pyc'
+import '_locale' # <class '_frozen_importlib.BuiltinImporter'>
+import 'locale' # <_frozen_importlib_external.SourceFileLoader object at 0x10418e1b0>
+# /opt/miniconda3/lib/python3.13/__pycache__/signal.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/signal.py
+# code object from '/opt/miniconda3/lib/python3.13/__pycache__/signal.cpython-313.pyc'
+import 'signal' # <_frozen_importlib_external.SourceFileLoader object at 0x1041e4d70>
+# extension module 'fcntl' loaded from '/opt/miniconda3/lib/python3.13/lib-dynload/fcntl.cpython-313-darwin.so'
+# extension module 'fcntl' executed from '/opt/miniconda3/lib/python3.13/lib-dynload/fcntl.cpython-313-darwin.so'
+import 'fcntl' # <_frozen_importlib_external.ExtensionFileLoader object at 0x104127770>
+# extension module '_posixsubprocess' loaded from '/opt/miniconda3/lib/python3.13/lib-dynload/_posixsubprocess.cpython-313-darwin.so'
+# extension module '_posixsubprocess' executed from '/opt/miniconda3/lib/python3.13/lib-dynload/_posixsubprocess.cpython-313-darwin.so'
+import '_posixsubprocess' # <_frozen_importlib_external.ExtensionFileLoader object at 0x104193250>
+import 'subprocess' # <_frozen_importlib_external.SourceFileLoader object at 0x10415a2d0>
+# /opt/miniconda3/lib/python3.13/__pycache__/ssl.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/ssl.py
+# code object from '/opt/miniconda3/lib/python3.13/__pycache__/ssl.cpython-313.pyc'
+# extension module '_ssl' loaded from '/opt/miniconda3/lib/python3.13/lib-dynload/_ssl.cpython-313-darwin.so'
+# extension module '_ssl' executed from '/opt/miniconda3/lib/python3.13/lib-dynload/_ssl.cpython-313-darwin.so'
+import '_ssl' # <_frozen_importlib_external.ExtensionFileLoader object at 0x1041937d0>
+import 'ssl' # <_frozen_importlib_external.SourceFileLoader object at 0x10418e510>
+# /opt/miniconda3/lib/python3.13/asyncio/__pycache__/constants.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/asyncio/constants.py
+# code object from '/opt/miniconda3/lib/python3.13/asyncio/__pycache__/constants.cpython-313.pyc'
+import 'asyncio.constants' # <_frozen_importlib_external.SourceFileLoader object at 0x1041e5250>
+# /opt/miniconda3/lib/python3.13/asyncio/__pycache__/coroutines.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/asyncio/coroutines.py
+# code object from '/opt/miniconda3/lib/python3.13/asyncio/__pycache__/coroutines.cpython-313.pyc'
+import 'asyncio.coroutines' # <_frozen_importlib_external.SourceFileLoader object at 0x1041e7650>
+# /opt/miniconda3/lib/python3.13/asyncio/__pycache__/events.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/asyncio/events.py
+# code object from '/opt/miniconda3/lib/python3.13/asyncio/__pycache__/events.cpython-313.pyc'
+# /opt/miniconda3/lib/python3.13/asyncio/__pycache__/format_helpers.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/asyncio/format_helpers.py
+# code object from '/opt/miniconda3/lib/python3.13/asyncio/__pycache__/format_helpers.cpython-313.pyc'
+import 'asyncio.format_helpers' # <_frozen_importlib_external.SourceFileLoader object at 0x104294650>
+# extension module '_asyncio' loaded from '/opt/miniconda3/lib/python3.13/lib-dynload/_asyncio.cpython-313-darwin.so'
+# /opt/miniconda3/lib/python3.13/asyncio/__pycache__/base_futures.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/asyncio/base_futures.py
+# code object from '/opt/miniconda3/lib/python3.13/asyncio/__pycache__/base_futures.cpython-313.pyc'
+import 'asyncio.base_futures' # <_frozen_importlib_external.SourceFileLoader object at 0x104294ef0>
+# /opt/miniconda3/lib/python3.13/asyncio/__pycache__/exceptions.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/asyncio/exceptions.py
+# code object from '/opt/miniconda3/lib/python3.13/asyncio/__pycache__/exceptions.cpython-313.pyc'
+import 'asyncio.exceptions' # <_frozen_importlib_external.SourceFileLoader object at 0x104295070>
+# /opt/miniconda3/lib/python3.13/asyncio/__pycache__/base_tasks.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/asyncio/base_tasks.py
+# code object from '/opt/miniconda3/lib/python3.13/asyncio/__pycache__/base_tasks.cpython-313.pyc'
+import 'asyncio.base_tasks' # <_frozen_importlib_external.SourceFileLoader object at 0x104295250>
+# extension module '_asyncio' executed from '/opt/miniconda3/lib/python3.13/lib-dynload/_asyncio.cpython-313-darwin.so'
+import '_asyncio' # <_frozen_importlib_external.ExtensionFileLoader object at 0x1041aba80>
+import 'asyncio.events' # <_frozen_importlib_external.SourceFileLoader object at 0x1041e7890>
+# /opt/miniconda3/lib/python3.13/asyncio/__pycache__/futures.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/asyncio/futures.py
+# code object from '/opt/miniconda3/lib/python3.13/asyncio/__pycache__/futures.cpython-313.pyc'
+import 'asyncio.futures' # <_frozen_importlib_external.SourceFileLoader object at 0x104294a10>
+# /opt/miniconda3/lib/python3.13/asyncio/__pycache__/protocols.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/asyncio/protocols.py
+# code object from '/opt/miniconda3/lib/python3.13/asyncio/__pycache__/protocols.cpython-313.pyc'
+import 'asyncio.protocols' # <_frozen_importlib_external.SourceFileLoader object at 0x104294e90>
+# /opt/miniconda3/lib/python3.13/asyncio/__pycache__/sslproto.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/asyncio/sslproto.py
+# code object from '/opt/miniconda3/lib/python3.13/asyncio/__pycache__/sslproto.cpython-313.pyc'
+# /opt/miniconda3/lib/python3.13/asyncio/__pycache__/transports.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/asyncio/transports.py
+# code object from '/opt/miniconda3/lib/python3.13/asyncio/__pycache__/transports.cpython-313.pyc'
+import 'asyncio.transports' # <_frozen_importlib_external.SourceFileLoader object at 0x104295c70>
+# /opt/miniconda3/lib/python3.13/asyncio/__pycache__/log.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/asyncio/log.py
+# code object from '/opt/miniconda3/lib/python3.13/asyncio/__pycache__/log.cpython-313.pyc'
+import 'asyncio.log' # <_frozen_importlib_external.SourceFileLoader object at 0x104296cf0>
+import 'asyncio.sslproto' # <_frozen_importlib_external.SourceFileLoader object at 0x104295af0>
+# /opt/miniconda3/lib/python3.13/asyncio/__pycache__/staggered.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/asyncio/staggered.py
+# code object from '/opt/miniconda3/lib/python3.13/asyncio/__pycache__/staggered.cpython-313.pyc'
+# /opt/miniconda3/lib/python3.13/asyncio/__pycache__/locks.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/asyncio/locks.py
+# code object from '/opt/miniconda3/lib/python3.13/asyncio/__pycache__/locks.cpython-313.pyc'
+# /opt/miniconda3/lib/python3.13/asyncio/__pycache__/mixins.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/asyncio/mixins.py
+# code object from '/opt/miniconda3/lib/python3.13/asyncio/__pycache__/mixins.cpython-313.pyc'
+import 'asyncio.mixins' # <_frozen_importlib_external.SourceFileLoader object at 0x104297710>
+import 'asyncio.locks' # <_frozen_importlib_external.SourceFileLoader object at 0x104296e70>
+# /opt/miniconda3/lib/python3.13/asyncio/__pycache__/tasks.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/asyncio/tasks.py
+# code object from '/opt/miniconda3/lib/python3.13/asyncio/__pycache__/tasks.cpython-313.pyc'
+# /opt/miniconda3/lib/python3.13/asyncio/__pycache__/queues.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/asyncio/queues.py
+# code object from '/opt/miniconda3/lib/python3.13/asyncio/__pycache__/queues.cpython-313.pyc'
+import 'asyncio.queues' # <_frozen_importlib_external.SourceFileLoader object at 0x1042f42f0>
+# /opt/miniconda3/lib/python3.13/asyncio/__pycache__/timeouts.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/asyncio/timeouts.py
+# code object from '/opt/miniconda3/lib/python3.13/asyncio/__pycache__/timeouts.cpython-313.pyc'
+import 'asyncio.timeouts' # <_frozen_importlib_external.SourceFileLoader object at 0x1042f4590>
+import 'asyncio.tasks' # <_frozen_importlib_external.SourceFileLoader object at 0x104297470>
+import 'asyncio.staggered' # <_frozen_importlib_external.SourceFileLoader object at 0x104295c10>
+# /opt/miniconda3/lib/python3.13/asyncio/__pycache__/trsock.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/asyncio/trsock.py
+# code object from '/opt/miniconda3/lib/python3.13/asyncio/__pycache__/trsock.cpython-313.pyc'
+import 'asyncio.trsock' # <_frozen_importlib_external.SourceFileLoader object at 0x104297b90>
+import 'asyncio.base_events' # <_frozen_importlib_external.SourceFileLoader object at 0x1040e7290>
+# /opt/miniconda3/lib/python3.13/asyncio/__pycache__/runners.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/asyncio/runners.py
+# code object from '/opt/miniconda3/lib/python3.13/asyncio/__pycache__/runners.cpython-313.pyc'
+import 'asyncio.runners' # <_frozen_importlib_external.SourceFileLoader object at 0x1040e7470>
+# /opt/miniconda3/lib/python3.13/asyncio/__pycache__/streams.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/asyncio/streams.py
+# code object from '/opt/miniconda3/lib/python3.13/asyncio/__pycache__/streams.cpython-313.pyc'
+import 'asyncio.streams' # <_frozen_importlib_external.SourceFileLoader object at 0x1042f4a70>
+# /opt/miniconda3/lib/python3.13/asyncio/__pycache__/subprocess.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/asyncio/subprocess.py
+# code object from '/opt/miniconda3/lib/python3.13/asyncio/__pycache__/subprocess.cpython-313.pyc'
+import 'asyncio.subprocess' # <_frozen_importlib_external.SourceFileLoader object at 0x1042f4ef0>
+# /opt/miniconda3/lib/python3.13/asyncio/__pycache__/taskgroups.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/asyncio/taskgroups.py
+# code object from '/opt/miniconda3/lib/python3.13/asyncio/__pycache__/taskgroups.cpython-313.pyc'
+import 'asyncio.taskgroups' # <_frozen_importlib_external.SourceFileLoader object at 0x1042f5d90>
+# /opt/miniconda3/lib/python3.13/asyncio/__pycache__/threads.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/asyncio/threads.py
+# code object from '/opt/miniconda3/lib/python3.13/asyncio/__pycache__/threads.cpython-313.pyc'
+import 'asyncio.threads' # <_frozen_importlib_external.SourceFileLoader object at 0x1042f61b0>
+# /opt/miniconda3/lib/python3.13/asyncio/__pycache__/unix_events.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/asyncio/unix_events.py
+# code object from '/opt/miniconda3/lib/python3.13/asyncio/__pycache__/unix_events.cpython-313.pyc'
+# /opt/miniconda3/lib/python3.13/asyncio/__pycache__/base_subprocess.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/asyncio/base_subprocess.py
+# code object from '/opt/miniconda3/lib/python3.13/asyncio/__pycache__/base_subprocess.cpython-313.pyc'
+import 'asyncio.base_subprocess' # <_frozen_importlib_external.SourceFileLoader object at 0x1042f6f30>
+# /opt/miniconda3/lib/python3.13/asyncio/__pycache__/selector_events.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/asyncio/selector_events.py
+# code object from '/opt/miniconda3/lib/python3.13/asyncio/__pycache__/selector_events.cpython-313.pyc'
+import 'asyncio.selector_events' # <_frozen_importlib_external.SourceFileLoader object at 0x1047444d0>
+import 'asyncio.unix_events' # <_frozen_importlib_external.SourceFileLoader object at 0x1042f6330>
+import 'asyncio' # <_frozen_importlib_external.SourceFileLoader object at 0x1040e7170>
+import 'cmdop.services._sync_wrapper' # <_frozen_importlib_external.SourceFileLoader object at 0x1018b5070>
+import 'cmdop.services.agent.sync' # <_frozen_importlib_external.SourceFileLoader object at 0x1018d82d0>
+import 'cmdop.services.agent' # <_frozen_importlib_external.SourceFileLoader object at 0x101871230>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/browser/__pycache__/__init__.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/browser/__init__.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/browser/__pycache__/__init__.cpython-313.pyc'
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/browser/__pycache__/session.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/browser/session.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/browser/__pycache__/session.cpython-313.pyc'
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/browser/__pycache__/models.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/browser/models.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/browser/__pycache__/models.cpython-313.pyc'
+import 'cmdop.services.browser.models' # <_frozen_importlib_external.SourceFileLoader object at 0x104746870>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/browser/capabilities/__pycache__/__init__.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/browser/capabilities/__init__.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/browser/capabilities/__pycache__/__init__.cpython-313.pyc'
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/browser/capabilities/__pycache__/scroll.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/browser/capabilities/scroll.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/browser/capabilities/__pycache__/scroll.cpython-313.pyc'
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/browser/js/__pycache__/__init__.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/browser/js/__init__.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/browser/js/__pycache__/__init__.cpython-313.pyc'
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/browser/js/__pycache__/core.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/browser/js/core.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/browser/js/__pycache__/core.cpython-313.pyc'
+import 'cmdop.services.browser.js.core' # <_frozen_importlib_external.SourceFileLoader object at 0x104747d10>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/browser/js/__pycache__/fetch.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/browser/js/fetch.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/browser/js/__pycache__/fetch.cpython-313.pyc'
+import 'cmdop.services.browser.js.fetch' # <_frozen_importlib_external.SourceFileLoader object at 0x104747dd0>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/browser/js/__pycache__/scroll.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/browser/js/scroll.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/browser/js/__pycache__/scroll.cpython-313.pyc'
+import 'cmdop.services.browser.js.scroll' # <_frozen_importlib_external.SourceFileLoader object at 0x104747f50>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/browser/js/__pycache__/interaction.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/browser/js/interaction.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/browser/js/__pycache__/interaction.cpython-313.pyc'
+import 'cmdop.services.browser.js.interaction' # <_frozen_importlib_external.SourceFileLoader object at 0x1047b4170>
+import 'cmdop.services.browser.js' # <_frozen_importlib_external.SourceFileLoader object at 0x104747bf0>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/browser/capabilities/__pycache__/_base.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/browser/capabilities/_base.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/browser/capabilities/__pycache__/_base.cpython-313.pyc'
+import 'cmdop.services.browser.capabilities._base' # <_frozen_importlib_external.SourceFileLoader object at 0x1047b41d0>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/browser/capabilities/__pycache__/_helpers.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/browser/capabilities/_helpers.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/browser/capabilities/__pycache__/_helpers.cpython-313.pyc'
+import 'cmdop.services.browser.capabilities._helpers' # <_frozen_importlib_external.SourceFileLoader object at 0x1047b4590>
+import 'cmdop.services.browser.capabilities.scroll' # <_frozen_importlib_external.SourceFileLoader object at 0x104747770>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/browser/capabilities/__pycache__/input.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/browser/capabilities/input.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/browser/capabilities/__pycache__/input.cpython-313.pyc'
+import 'cmdop.services.browser.capabilities.input' # <_frozen_importlib_external.SourceFileLoader object at 0x1047b45f0>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/browser/capabilities/__pycache__/timing.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/browser/capabilities/timing.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/browser/capabilities/__pycache__/timing.cpython-313.pyc'
+import 'cmdop.services.browser.capabilities.timing' # <_frozen_importlib_external.SourceFileLoader object at 0x1047b4890>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/browser/capabilities/__pycache__/dom.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/browser/capabilities/dom.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/browser/capabilities/__pycache__/dom.cpython-313.pyc'
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/browser/__pycache__/parsing.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/browser/parsing.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/browser/__pycache__/parsing.cpython-313.pyc'
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/bs4/__pycache__/__init__.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/bs4/__init__.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/bs4/__pycache__/__init__.cpython-313.pyc'
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/bs4/builder/__pycache__/__init__.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/bs4/builder/__init__.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/bs4/builder/__pycache__/__init__.cpython-313.pyc'
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/bs4/__pycache__/element.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/bs4/element.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/bs4/__pycache__/element.cpython-313.pyc'
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/bs4/__pycache__/css.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/bs4/css.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/bs4/__pycache__/css.cpython-313.pyc'
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/bs4/__pycache__/_typing.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/bs4/_typing.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/bs4/__pycache__/_typing.cpython-313.pyc'
+import 'bs4._typing' # <_frozen_importlib_external.SourceFileLoader object at 0x1047b7ef0>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/soupsieve/__pycache__/__init__.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/soupsieve/__init__.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/soupsieve/__pycache__/__init__.cpython-313.pyc'
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/soupsieve/__pycache__/__meta__.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/soupsieve/__meta__.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/soupsieve/__pycache__/__meta__.cpython-313.pyc'
+import 'soupsieve.__meta__' # <_frozen_importlib_external.SourceFileLoader object at 0x1047ec5f0>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/soupsieve/__pycache__/css_parser.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/soupsieve/css_parser.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/soupsieve/__pycache__/css_parser.cpython-313.pyc'
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/soupsieve/__pycache__/util.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/soupsieve/util.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/soupsieve/__pycache__/util.cpython-313.pyc'
+import 'soupsieve.util' # <_frozen_importlib_external.SourceFileLoader object at 0x1047ed7f0>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/soupsieve/__pycache__/css_match.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/soupsieve/css_match.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/soupsieve/__pycache__/css_match.cpython-313.pyc'
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/soupsieve/__pycache__/css_types.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/soupsieve/css_types.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/soupsieve/__pycache__/css_types.cpython-313.pyc'
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/soupsieve/__pycache__/pretty.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/soupsieve/pretty.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/soupsieve/__pycache__/pretty.cpython-313.pyc'
+import 'soupsieve.pretty' # <_frozen_importlib_external.SourceFileLoader object at 0x10493c5f0>
+import 'soupsieve.css_types' # <_frozen_importlib_external.SourceFileLoader object at 0x1047ee4b0>
+# extension module 'unicodedata' loaded from '/opt/miniconda3/lib/python3.13/lib-dynload/unicodedata.cpython-313-darwin.so'
+# extension module 'unicodedata' executed from '/opt/miniconda3/lib/python3.13/lib-dynload/unicodedata.cpython-313-darwin.so'
+import 'unicodedata' # <_frozen_importlib_external.ExtensionFileLoader object at 0x1047e7150>
+import 'soupsieve.css_match' # <_frozen_importlib_external.SourceFileLoader object at 0x1047ee3f0>
+import 'soupsieve.css_parser' # <_frozen_importlib_external.SourceFileLoader object at 0x1047ed4f0>
+import 'soupsieve' # <_frozen_importlib_external.SourceFileLoader object at 0x1047ec4d0>
+import 'bs4.css' # <_frozen_importlib_external.SourceFileLoader object at 0x1047b6990>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/bs4/__pycache__/_deprecation.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/bs4/_deprecation.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/bs4/__pycache__/_deprecation.cpython-313.pyc'
+import 'bs4._deprecation' # <_frozen_importlib_external.SourceFileLoader object at 0x1047b7e90>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/bs4/__pycache__/formatter.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/bs4/formatter.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/bs4/__pycache__/formatter.cpython-313.pyc'
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/bs4/__pycache__/dammit.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/bs4/dammit.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/bs4/__pycache__/dammit.cpython-313.pyc'
+# /opt/miniconda3/lib/python3.13/html/__pycache__/__init__.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/html/__init__.py
+# code object from '/opt/miniconda3/lib/python3.13/html/__pycache__/__init__.cpython-313.pyc'
+# /opt/miniconda3/lib/python3.13/html/__pycache__/entities.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/html/entities.py
+# code object from '/opt/miniconda3/lib/python3.13/html/__pycache__/entities.cpython-313.pyc'
+import 'html.entities' # <_frozen_importlib_external.SourceFileLoader object at 0x10493d6d0>
+import 'html' # <_frozen_importlib_external.SourceFileLoader object at 0x10493d970>
+import 'bs4.dammit' # <_frozen_importlib_external.SourceFileLoader object at 0x10493d670>
+import 'bs4.formatter' # <_frozen_importlib_external.SourceFileLoader object at 0x1047edd90>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/bs4/__pycache__/_warnings.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/bs4/_warnings.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/bs4/__pycache__/_warnings.cpython-313.pyc'
+import 'bs4._warnings' # <_frozen_importlib_external.SourceFileLoader object at 0x10493cef0>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/bs4/__pycache__/filter.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/bs4/filter.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/bs4/__pycache__/filter.cpython-313.pyc'
+import 'bs4.filter' # <_frozen_importlib_external.SourceFileLoader object at 0x10493eb70>
+import 'bs4.element' # <_frozen_importlib_external.SourceFileLoader object at 0x1047b6030>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/bs4/__pycache__/exceptions.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/bs4/exceptions.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/bs4/__pycache__/exceptions.cpython-313.pyc'
+import 'bs4.exceptions' # <_frozen_importlib_external.SourceFileLoader object at 0x1047b6d50>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/bs4/builder/__pycache__/_htmlparser.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/bs4/builder/_htmlparser.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/bs4/builder/__pycache__/_htmlparser.cpython-313.pyc'
+# /opt/miniconda3/lib/python3.13/html/__pycache__/parser.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/html/parser.py
+# code object from '/opt/miniconda3/lib/python3.13/html/__pycache__/parser.cpython-313.pyc'
+# /opt/miniconda3/lib/python3.13/__pycache__/_markupbase.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/_markupbase.py
+# code object from '/opt/miniconda3/lib/python3.13/__pycache__/_markupbase.cpython-313.pyc'
+import '_markupbase' # <_frozen_importlib_external.SourceFileLoader object at 0x10493fad0>
+import 'html.parser' # <_frozen_importlib_external.SourceFileLoader object at 0x10493f3b0>
+import 'bs4.builder._htmlparser' # <_frozen_importlib_external.SourceFileLoader object at 0x10493e210>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/bs4/builder/__pycache__/_html5lib.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/bs4/builder/_html5lib.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/bs4/builder/__pycache__/_html5lib.cpython-313.pyc'
+# destroy bs4.builder._html5lib
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/bs4/builder/__pycache__/_lxml.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/bs4/builder/_lxml.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/bs4/builder/__pycache__/_lxml.cpython-313.pyc'
+# destroy bs4.builder._lxml
+import 'bs4.builder' # <_frozen_importlib_external.SourceFileLoader object at 0x1047b5cd0>
+import 'bs4' # <_frozen_importlib_external.SourceFileLoader object at 0x1047b52b0>
+import 'cmdop.services.browser.parsing' # <_frozen_importlib_external.SourceFileLoader object at 0x1047b4dd0>
+import 'cmdop.services.browser.capabilities.dom' # <_frozen_importlib_external.SourceFileLoader object at 0x1047b4b90>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/browser/capabilities/__pycache__/fetch.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/browser/capabilities/fetch.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/browser/capabilities/__pycache__/fetch.cpython-313.pyc'
+import 'cmdop.services.browser.capabilities.fetch' # <_frozen_importlib_external.SourceFileLoader object at 0x1047b5130>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/browser/capabilities/__pycache__/network.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/browser/capabilities/network.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/browser/capabilities/__pycache__/network.cpython-313.pyc'
+import 'cmdop.services.browser.capabilities.network' # <_frozen_importlib_external.SourceFileLoader object at 0x10493edb0>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/browser/capabilities/__pycache__/visual.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/browser/capabilities/visual.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/browser/capabilities/__pycache__/visual.cpython-313.pyc'
+import 'cmdop.services.browser.capabilities.visual' # <_frozen_importlib_external.SourceFileLoader object at 0x104fe86b0>
+import 'cmdop.services.browser.capabilities' # <_frozen_importlib_external.SourceFileLoader object at 0x1047468d0>
+import 'cmdop.services.browser.session' # <_frozen_importlib_external.SourceFileLoader object at 0x1040e72f0>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/browser/service/__pycache__/__init__.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/browser/service/__init__.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/browser/service/__pycache__/__init__.cpython-313.pyc'
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/browser/service/__pycache__/sync.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/browser/service/sync.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/browser/service/__pycache__/sync.cpython-313.pyc'
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/browser/service/__pycache__/_helpers.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/browser/service/_helpers.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/browser/service/__pycache__/_helpers.cpython-313.pyc'
+import 'cmdop.services.browser.service._helpers' # <_frozen_importlib_external.SourceFileLoader object at 0x104fe9a90>
+import 'cmdop.services.browser.service.sync' # <_frozen_importlib_external.SourceFileLoader object at 0x104fe8710>
+import 'cmdop.services.browser.service' # <_frozen_importlib_external.SourceFileLoader object at 0x104746810>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/browser/service/__pycache__/aio.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/browser/service/aio.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/browser/service/__pycache__/aio.cpython-313.pyc'
+import 'cmdop.services.browser.service.aio' # <_frozen_importlib_external.SourceFileLoader object at 0x1047465d0>
+import 'cmdop.services.browser' # <_frozen_importlib_external.SourceFileLoader object at 0x1017e7e90>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/download/__pycache__/__init__.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/download/__init__.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/download/__pycache__/__init__.cpython-313.pyc'
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/download/__pycache__/_aio.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/download/_aio.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/download/__pycache__/_aio.cpython-313.pyc'
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/__pycache__/logging.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/logging.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/__pycache__/logging.cpython-313.pyc'
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/__init__.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__init__.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/__init__.cpython-313.pyc'
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/_extension.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/_extension.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/_extension.cpython-313.pyc'
+import 'rich._extension' # <_frozen_importlib_external.SourceFileLoader object at 0x104fea270>
+import 'rich' # <_frozen_importlib_external.SourceFileLoader object at 0x104fea030>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/console.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/console.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/console.cpython-313.pyc'
+# /opt/miniconda3/lib/python3.13/__pycache__/getpass.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/getpass.py
+# code object from '/opt/miniconda3/lib/python3.13/__pycache__/getpass.cpython-313.pyc'
+# extension module 'termios' loaded from '/opt/miniconda3/lib/python3.13/lib-dynload/termios.cpython-313-darwin.so'
+# extension module 'termios' executed from '/opt/miniconda3/lib/python3.13/lib-dynload/termios.cpython-313-darwin.so'
+import 'termios' # <_frozen_importlib_external.ExtensionFileLoader object at 0x104feb050>
+import 'getpass' # <_frozen_importlib_external.SourceFileLoader object at 0x104fea450>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/_null_file.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/_null_file.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/_null_file.cpython-313.pyc'
+import 'rich._null_file' # <_frozen_importlib_external.SourceFileLoader object at 0x104feac30>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/errors.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/errors.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/errors.cpython-313.pyc'
+import 'rich.errors' # <_frozen_importlib_external.SourceFileLoader object at 0x104febb90>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/themes.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/themes.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/themes.cpython-313.pyc'
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/default_styles.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/default_styles.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/default_styles.cpython-313.pyc'
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/style.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/style.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/style.cpython-313.pyc'
+# /opt/miniconda3/lib/python3.13/__pycache__/pickle.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/pickle.py
+# code object from '/opt/miniconda3/lib/python3.13/__pycache__/pickle.cpython-313.pyc'
+# /opt/miniconda3/lib/python3.13/__pycache__/_compat_pickle.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/_compat_pickle.py
+# code object from '/opt/miniconda3/lib/python3.13/__pycache__/_compat_pickle.cpython-313.pyc'
+import '_compat_pickle' # <_frozen_importlib_external.SourceFileLoader object at 0x105049370>
+# extension module '_pickle' loaded from '/opt/miniconda3/lib/python3.13/lib-dynload/_pickle.cpython-313-darwin.so'
+# extension module '_pickle' executed from '/opt/miniconda3/lib/python3.13/lib-dynload/_pickle.cpython-313-darwin.so'
+import '_pickle' # <_frozen_importlib_external.ExtensionFileLoader object at 0x10504a450>
+import 'pickle' # <_frozen_importlib_external.SourceFileLoader object at 0x105048e90>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/color.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/color.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/color.cpython-313.pyc'
+# /opt/miniconda3/lib/python3.13/__pycache__/colorsys.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/colorsys.py
+# code object from '/opt/miniconda3/lib/python3.13/__pycache__/colorsys.cpython-313.pyc'
+import 'colorsys' # <_frozen_importlib_external.SourceFileLoader object at 0x10504af90>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/_palettes.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/_palettes.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/_palettes.cpython-313.pyc'
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/palette.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/palette.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/palette.cpython-313.pyc'
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/color_triplet.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/color_triplet.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/color_triplet.cpython-313.pyc'
+import 'rich.color_triplet' # <_frozen_importlib_external.SourceFileLoader object at 0x10504b470>
+import 'rich.palette' # <_frozen_importlib_external.SourceFileLoader object at 0x10504b2f0>
+import 'rich._palettes' # <_frozen_importlib_external.SourceFileLoader object at 0x10504b1d0>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/repr.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/repr.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/repr.cpython-313.pyc'
+import 'rich.repr' # <_frozen_importlib_external.SourceFileLoader object at 0x10504b290>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/terminal_theme.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/terminal_theme.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/terminal_theme.cpython-313.pyc'
+import 'rich.terminal_theme' # <_frozen_importlib_external.SourceFileLoader object at 0x10504b950>
+import 'rich.color' # <_frozen_importlib_external.SourceFileLoader object at 0x10504abd0>
+import 'rich.style' # <_frozen_importlib_external.SourceFileLoader object at 0x105048770>
+import 'rich.default_styles' # <_frozen_importlib_external.SourceFileLoader object at 0x1050483b0>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/theme.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/theme.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/theme.cpython-313.pyc'
+# /opt/miniconda3/lib/python3.13/__pycache__/configparser.cpython-313.pyc matches /opt/miniconda3/lib/python3.13/configparser.py
+# code object from '/opt/miniconda3/lib/python3.13/__pycache__/configparser.cpython-313.pyc'
+import 'configparser' # <_frozen_importlib_external.SourceFileLoader object at 0x10504bcb0>
+import 'rich.theme' # <_frozen_importlib_external.SourceFileLoader object at 0x1050487d0>
+import 'rich.themes' # <_frozen_importlib_external.SourceFileLoader object at 0x104febcb0>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/_emoji_replace.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/_emoji_replace.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/_emoji_replace.cpython-313.pyc'
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/_emoji_codes.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/_emoji_codes.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/_emoji_codes.cpython-313.pyc'
+import 'rich._emoji_codes' # <_frozen_importlib_external.SourceFileLoader object at 0x10504bc50>
+import 'rich._emoji_replace' # <_frozen_importlib_external.SourceFileLoader object at 0x105048590>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/_export_format.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/_export_format.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/_export_format.cpython-313.pyc'
+import 'rich._export_format' # <_frozen_importlib_external.SourceFileLoader object at 0x10504aa50>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/_fileno.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/_fileno.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/_fileno.cpython-313.pyc'
+import 'rich._fileno' # <_frozen_importlib_external.SourceFileLoader object at 0x10510a5d0>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/_log_render.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/_log_render.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/_log_render.cpython-313.pyc'
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/text.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/text.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/text.cpython-313.pyc'
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/_loop.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/_loop.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/_loop.cpython-313.pyc'
+import 'rich._loop' # <_frozen_importlib_external.SourceFileLoader object at 0x10510a8d0>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/_pick.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/_pick.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/_pick.cpython-313.pyc'
+import 'rich._pick' # <_frozen_importlib_external.SourceFileLoader object at 0x10510ac30>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/_wrap.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/_wrap.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/_wrap.cpython-313.pyc'
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/cells.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/cells.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/cells.cpython-313.pyc'
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/_unicode_data/__pycache__/__init__.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/_unicode_data/__init__.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/_unicode_data/__pycache__/__init__.cpython-313.pyc'
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/_unicode_data/__pycache__/_versions.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/_unicode_data/_versions.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/_unicode_data/__pycache__/_versions.cpython-313.pyc'
+import 'rich._unicode_data._versions' # <_frozen_importlib_external.SourceFileLoader object at 0x105154290>
+import 'rich._unicode_data' # <_frozen_importlib_external.SourceFileLoader object at 0x10510be30>
+import 'rich.cells' # <_frozen_importlib_external.SourceFileLoader object at 0x10510bbf0>
+import 'rich._wrap' # <_frozen_importlib_external.SourceFileLoader object at 0x10510b1d0>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/align.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/align.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/align.cpython-313.pyc'
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/constrain.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/constrain.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/constrain.cpython-313.pyc'
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/jupyter.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/jupyter.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/jupyter.cpython-313.pyc'
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/segment.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/segment.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/segment.cpython-313.pyc'
+import 'rich.segment' # <_frozen_importlib_external.SourceFileLoader object at 0x105154ad0>
+import 'rich.jupyter' # <_frozen_importlib_external.SourceFileLoader object at 0x1051547d0>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/measure.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/measure.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/measure.cpython-313.pyc'
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/protocol.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/protocol.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/protocol.cpython-313.pyc'
+import 'rich.protocol' # <_frozen_importlib_external.SourceFileLoader object at 0x1051556d0>
+import 'rich.measure' # <_frozen_importlib_external.SourceFileLoader object at 0x105155430>
+import 'rich.constrain' # <_frozen_importlib_external.SourceFileLoader object at 0x1051545f0>
+import 'rich.align' # <_frozen_importlib_external.SourceFileLoader object at 0x10510bb30>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/containers.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/containers.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/containers.cpython-313.pyc'
+import 'rich.containers' # <_frozen_importlib_external.SourceFileLoader object at 0x105155970>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/control.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/control.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/control.cpython-313.pyc'
+import 'rich.control' # <_frozen_importlib_external.SourceFileLoader object at 0x105155a90>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/emoji.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/emoji.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/emoji.cpython-313.pyc'
+import 'rich.emoji' # <_frozen_importlib_external.SourceFileLoader object at 0x105155f70>
+import 'rich.text' # <_frozen_importlib_external.SourceFileLoader object at 0x10510a750>
+import 'rich._log_render' # <_frozen_importlib_external.SourceFileLoader object at 0x10510a570>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/highlighter.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/highlighter.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/highlighter.cpython-313.pyc'
+import 'rich.highlighter' # <_frozen_importlib_external.SourceFileLoader object at 0x10510a690>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/markup.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/markup.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/markup.cpython-313.pyc'
+import 'rich.markup' # <_frozen_importlib_external.SourceFileLoader object at 0x1051564b0>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/pager.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/pager.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/pager.cpython-313.pyc'
+import 'rich.pager' # <_frozen_importlib_external.SourceFileLoader object at 0x1051566f0>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/pretty.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/pretty.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/pretty.cpython-313.pyc'
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/abc.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/abc.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/abc.cpython-313.pyc'
+import 'rich.abc' # <_frozen_importlib_external.SourceFileLoader object at 0x105156c30>
+import 'rich.pretty' # <_frozen_importlib_external.SourceFileLoader object at 0x105156870>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/region.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/region.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/region.cpython-313.pyc'
+import 'rich.region' # <_frozen_importlib_external.SourceFileLoader object at 0x105157a70>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/scope.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/scope.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/scope.cpython-313.pyc'
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/panel.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/panel.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/panel.cpython-313.pyc'
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/box.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/box.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/box.cpython-313.pyc'
+import 'rich.box' # <_frozen_importlib_external.SourceFileLoader object at 0x105157fb0>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/padding.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/padding.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/padding.cpython-313.pyc'
+import 'rich.padding' # <_frozen_importlib_external.SourceFileLoader object at 0x1053343b0>
+import 'rich.panel' # <_frozen_importlib_external.SourceFileLoader object at 0x105157d70>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/table.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/table.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/table.cpython-313.pyc'
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/_ratio.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/_ratio.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/_ratio.cpython-313.pyc'
+import 'rich._ratio' # <_frozen_importlib_external.SourceFileLoader object at 0x105334830>
+import 'rich.table' # <_frozen_importlib_external.SourceFileLoader object at 0x105157f50>
+import 'rich.scope' # <_frozen_importlib_external.SourceFileLoader object at 0x105157bf0>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/screen.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/screen.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/screen.cpython-313.pyc'
+import 'rich.screen' # <_frozen_importlib_external.SourceFileLoader object at 0x105157c50>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/styled.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/styled.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/styled.cpython-313.pyc'
+import 'rich.styled' # <_frozen_importlib_external.SourceFileLoader object at 0x105157d10>
+import 'rich.console' # <_frozen_importlib_external.SourceFileLoader object at 0x104fe9fd0>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/logging.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/logging.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/logging.cpython-313.pyc'
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/traceback.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/traceback.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/traceback.cpython-313.pyc'
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pygments/__pycache__/__init__.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pygments/__init__.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pygments/__pycache__/__init__.cpython-313.pyc'
+import 'pygments' # <_frozen_importlib_external.SourceFileLoader object at 0x1053363f0>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pygments/lexers/__pycache__/__init__.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pygments/lexers/__init__.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pygments/lexers/__pycache__/__init__.cpython-313.pyc'
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pygments/lexers/__pycache__/_mapping.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pygments/lexers/_mapping.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pygments/lexers/__pycache__/_mapping.cpython-313.pyc'
+import 'pygments.lexers._mapping' # <_frozen_importlib_external.SourceFileLoader object at 0x105336d50>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pygments/__pycache__/modeline.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pygments/modeline.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pygments/__pycache__/modeline.cpython-313.pyc'
+import 'pygments.modeline' # <_frozen_importlib_external.SourceFileLoader object at 0x1053372f0>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pygments/__pycache__/plugin.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pygments/plugin.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pygments/__pycache__/plugin.cpython-313.pyc'
+import 'pygments.plugin' # <_frozen_importlib_external.SourceFileLoader object at 0x105337350>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pygments/__pycache__/util.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pygments/util.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pygments/__pycache__/util.cpython-313.pyc'
+import 'pygments.util' # <_frozen_importlib_external.SourceFileLoader object at 0x105337410>
+import 'pygments.lexers' # <_frozen_importlib_external.SourceFileLoader object at 0x105336330>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pygments/__pycache__/token.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pygments/token.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pygments/__pycache__/token.cpython-313.pyc'
+import 'pygments.token' # <_frozen_importlib_external.SourceFileLoader object at 0x105336cf0>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/columns.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/columns.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/columns.cpython-313.pyc'
+import 'rich.columns' # <_frozen_importlib_external.SourceFileLoader object at 0x1053d4530>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/syntax.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/syntax.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/rich/__pycache__/syntax.cpython-313.pyc'
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pygments/__pycache__/lexer.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pygments/lexer.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pygments/__pycache__/lexer.cpython-313.pyc'
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pygments/__pycache__/filter.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pygments/filter.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pygments/__pycache__/filter.cpython-313.pyc'
+import 'pygments.filter' # <_frozen_importlib_external.SourceFileLoader object at 0x1053d5a90>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pygments/filters/__pycache__/__init__.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pygments/filters/__init__.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pygments/filters/__pycache__/__init__.cpython-313.pyc'
+import 'pygments.filters' # <_frozen_importlib_external.SourceFileLoader object at 0x1053d5fd0>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pygments/__pycache__/regexopt.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pygments/regexopt.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pygments/__pycache__/regexopt.cpython-313.pyc'
+import 'pygments.regexopt' # <_frozen_importlib_external.SourceFileLoader object at 0x1053d68d0>
+import 'pygments.lexer' # <_frozen_importlib_external.SourceFileLoader object at 0x1053d47d0>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pygments/__pycache__/style.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pygments/style.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pygments/__pycache__/style.cpython-313.pyc'
+import 'pygments.style' # <_frozen_importlib_external.SourceFileLoader object at 0x1053d5670>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pygments/styles/__pycache__/__init__.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pygments/styles/__init__.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pygments/styles/__pycache__/__init__.cpython-313.pyc'
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pygments/styles/__pycache__/_mapping.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pygments/styles/_mapping.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/pygments/styles/__pycache__/_mapping.cpython-313.pyc'
+import 'pygments.styles._mapping' # <_frozen_importlib_external.SourceFileLoader object at 0x1053d6c30>
+import 'pygments.styles' # <_frozen_importlib_external.SourceFileLoader object at 0x1053d6ab0>
+import 'rich.syntax' # <_frozen_importlib_external.SourceFileLoader object at 0x1053d45f0>
+import 'rich.traceback' # <_frozen_importlib_external.SourceFileLoader object at 0x105335c10>
+import 'rich.logging' # <_frozen_importlib_external.SourceFileLoader object at 0x104fe9f70>
+import 'cmdop.logging' # <_frozen_importlib_external.SourceFileLoader object at 0x104fe9d90>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/download/__pycache__/_config.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/download/_config.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/download/__pycache__/_config.cpython-313.pyc'
+import 'cmdop.services.download._config' # <_frozen_importlib_external.SourceFileLoader object at 0x105048710>
+# /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/download/__pycache__/_models.cpython-313.pyc matches /Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/download/_models.py
+# code object from '/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/download/__pycache__/_models.cpython-313.pyc'
+import 'cmdop.services.download._models' # <_frozen_importlib_external.SourceFileLoader object at 0x105335b50>
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import openclaw
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 1026, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/openclaw/__init__.py", line 12, in <module>
+    from cmdop import *  # noqa: F401,F403
+    ^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 1026, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/__init__.py", line 37, in <module>
+    from cmdop.client import AsyncCMDOPClient, CMDOPClient
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 1026, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/client.py", line 12, in <module>
+    from cmdop.services.agent import AgentService, AsyncAgentService
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1310, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 1026, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/__init__.py", line 12, in <module>
+    from cmdop.services.download import AsyncDownloadService, DownloadService
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 1026, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/download/__init__.py", line 25, in <module>
+    from cmdop.services.download._aio import AsyncDownloadService
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 1026, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/Users/jatinadhikari/Documents/openclaw/.venv/lib/python3.13/site-packages/cmdop/services/download/_aio.py", line 26, in <module>
+    from cmdop.services.download._transfer import AsyncTransfer
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 1022, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1118, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1218, in get_data
+KeyboardInterrupt
+# clear sys.path_importer_cache
+# clear sys.path_hooks
+# clear builtins._
+# clear sys.path
+# clear sys.argv
+# clear sys.ps1
+# clear sys.ps2
+# clear sys.last_exc
+# clear sys.last_type
+# clear sys.last_value
+# clear sys.last_traceback
+# destroy cmdop.services.download._transfer
+# destroy cmdop.services.download._aio
+# destroy cmdop.services.download
+# destroy cmdop.services
+# destroy cmdop.client
+# destroy cmdop
+# destroy openclaw
+# clear sys.__interactivehook__
+# clear sys.meta_path
+# restore sys.stdin
+# restore sys.stdout
+# restore sys.stderr
+# cleanup[2] removing sys
+# cleanup[2] removing builtins
+# cleanup[2] removing _frozen_importlib
+# cleanup[2] removing _imp
+# cleanup[2] removing _thread
+# cleanup[2] removing _warnings
+# cleanup[2] removing _weakref
+# cleanup[2] removing _io
+# cleanup[2] removing marshal
+# cleanup[2] removing posix
+# cleanup[2] removing _frozen_importlib_external
+# cleanup[2] removing time
+# cleanup[2] removing zipimport
+# destroy zipimport
+# cleanup[2] removing _codecs
+# cleanup[2] removing codecs
+# cleanup[2] removing encodings.aliases
+# cleanup[2] removing encodings
+# cleanup[2] removing encodings.utf_8
+# cleanup[2] removing _signal
+# cleanup[2] removing _abc
+# cleanup[2] removing abc
+# cleanup[2] removing io
+# cleanup[2] removing __main__
+# destroy __main__
+# cleanup[2] removing _stat
+# cleanup[2] removing stat
+# cleanup[2] removing _collections_abc
+# cleanup[2] removing errno
+# cleanup[2] removing genericpath
+# cleanup[2] removing posixpath
+# cleanup[2] removing os.path
+# cleanup[2] removing os
+# cleanup[2] removing _sitebuiltins
+# cleanup[2] removing sitecustomize
+# destroy sitecustomize
+# cleanup[2] removing site
+# destroy site
+# cleanup[2] removing linecache
+# cleanup[2] removing __future__
+# destroy __future__
+# cleanup[2] removing collections.abc
+# cleanup[2] removing itertools
+# cleanup[2] removing keyword
+# cleanup[2] removing _operator
+# cleanup[2] removing operator
+# cleanup[2] removing reprlib
+# cleanup[2] removing _collections
+# cleanup[2] removing collections
+# cleanup[2] removing copyreg
+# cleanup[2] removing _functools
+# cleanup[2] removing functools
+# cleanup[2] removing types
+# cleanup[2] removing _typing
+# cleanup[2] removing typing
+# cleanup[2] removing enum
+# cleanup[2] removing _sre
+# cleanup[2] removing re._constants
+# cleanup[2] removing re._parser
+# cleanup[2] removing re._casefix
+# cleanup[2] removing re._compiler
+# cleanup[2] removing re
+# cleanup[2] removing urllib
+# destroy urllib
+# cleanup[2] removing math
+# cleanup[2] removing warnings
+# cleanup[2] removing ipaddress
+# cleanup[2] removing urllib.parse
+# destroy urllib.parse
+# cleanup[2] removing importlib._bootstrap
+# cleanup[2] removing importlib._bootstrap_external
+# cleanup[2] removing importlib
+# cleanup[2] removing contextlib
+# cleanup[2] removing _ast
+# destroy _ast
+# cleanup[2] removing ast
+# cleanup[2] removing _opcode
+# cleanup[2] removing _opcode_metadata
+# destroy _opcode_metadata
+# cleanup[2] removing opcode
+# destroy opcode
+# cleanup[2] removing dis
+# cleanup[2] removing importlib.machinery
+# cleanup[2] removing token
+# cleanup[2] removing _tokenize
+# cleanup[2] removing tokenize
+# cleanup[2] removing _weakrefset
+# destroy _weakrefset
+# cleanup[2] removing weakref
+# cleanup[2] removing inspect
+# cleanup[2] removing _socket
+# cleanup[2] removing typing_extensions
+# cleanup[2] removing _datetime
+# cleanup[2] removing datetime
+# cleanup[2] removing pydantic_core._pydantic_core
+# cleanup[2] removing numbers
+# cleanup[2] removing _decimal
+# cleanup[2] removing decimal
+# destroy decimal
+# cleanup[2] removing pydantic_core.core_schema
+# cleanup[2] removing pydantic_core
+# cleanup[2] removing pydantic.version
+# cleanup[2] removing pydantic.warnings
+# cleanup[2] removing pydantic._migration
+# cleanup[2] removing typing_inspection
+# destroy typing_inspection
+# cleanup[2] removing copy
+# cleanup[2] removing dataclasses
+# cleanup[2] removing textwrap
+# cleanup[2] removing typing_inspection.typing_objects
+# cleanup[2] removing typing_inspection.introspection
+# destroy typing_inspection.introspection
+# cleanup[2] removing pydantic._internal
+# cleanup[2] removing pydantic._internal._namespace_utils
+# cleanup[2] removing pydantic._internal._typing_extra
+# cleanup[2] removing pydantic._internal._repr
+# cleanup[2] removing pydantic.errors
+# cleanup[2] removing pydantic
+# destroy pydantic
+# cleanup[2] removing pydantic._internal._internal_dataclass
+# cleanup[2] removing pydantic.aliases
+# cleanup[2] removing pydantic.config
+# cleanup[2] removing pydantic._internal._config
+# cleanup[2] removing pydantic._internal._core_utils
+# cleanup[2] removing pydantic._internal._import_utils
+# cleanup[2] removing pydantic._internal._utils
+# cleanup[2] removing pydantic._internal._decorators
+# cleanup[2] removing _contextvars
+# cleanup[2] removing contextvars
+# cleanup[2] removing pydantic._internal._forward_ref
+# cleanup[2] removing pydantic._internal._generics
+# cleanup[2] removing pydantic._internal._docs_extraction
+# cleanup[2] removing pydantic._internal._fields
+# cleanup[2] removing pydantic.plugin
+# cleanup[2] removing pydantic.plugin._schema_validator
+# cleanup[2] removing pydantic._internal._mock_val_ser
+# cleanup[2] removing fnmatch
+# cleanup[2] removing glob
+# destroy glob
+# cleanup[2] removing pathlib._abc
+# cleanup[2] removing ntpath
+# cleanup[2] removing pwd
+# cleanup[2] removing grp
+# cleanup[2] removing pathlib._local
+# cleanup[2] removing pathlib
+# cleanup[2] removing fractions
+# destroy fractions
+# cleanup[2] removing _uuid
+# cleanup[2] removing uuid
+# destroy uuid
+# cleanup[2] removing threading
+# cleanup[2] removing sysconfig
+# cleanup[2] removing _sysconfigdata__darwin_darwin
+# destroy _sysconfigdata__darwin_darwin
+# cleanup[2] removing _osx_support
+# destroy _osx_support
+# cleanup[2] removing zoneinfo._tzpath
+# cleanup[2] removing _struct
+# cleanup[2] removing struct
+# cleanup[2] removing zoneinfo._common
+# cleanup[2] removing _zoneinfo
+# cleanup[2] removing zoneinfo
+# destroy zoneinfo
+# cleanup[2] removing pydantic.annotated_handlers
+# cleanup[2] removing pydantic.functional_validators
+# cleanup[2] removing pydantic._internal._core_metadata
+# cleanup[2] removing pydantic._internal._schema_generation_shared
+# cleanup[2] removing pydantic.json_schema
+# cleanup[2] removing pydantic._internal._discriminated_union
+# cleanup[2] removing pydantic._internal._known_annotated_metadata
+# cleanup[2] removing pydantic._internal._schema_gather
+# cleanup[2] removing pydantic._internal._generate_schema
+# cleanup[2] removing pydantic._internal._signature
+# cleanup[2] removing pydantic._internal._model_construction
+# cleanup[2] removing pydantic.main
+# cleanup[2] removing annotated_types
+# cleanup[2] removing pydantic._internal._validators
+# cleanup[2] removing binascii
+# cleanup[2] removing base64
+# cleanup[2] removing pydantic.types
+# cleanup[2] removing pydantic.fields
+# cleanup[2] removing _json
+# cleanup[2] removing json.scanner
+# cleanup[2] removing json.decoder
+# cleanup[2] removing json.encoder
+# cleanup[2] removing json
+# cleanup[2] removing email
+# cleanup[2] removing importlib._abc
+# cleanup[2] removing importlib.util
+# cleanup[2] removing zlib
+# cleanup[2] removing _compression
+# cleanup[2] removing _bz2
+# cleanup[2] removing bz2
+# cleanup[2] removing _lzma
+# cleanup[2] removing lzma
+# cleanup[2] removing shutil
+# cleanup[2] removing zipfile._path.glob
+# cleanup[2] removing zipfile._path
+# cleanup[2] removing zipfile
+# cleanup[2] removing importlib.metadata._meta
+# cleanup[2] removing importlib.metadata._collections
+# cleanup[2] removing importlib.metadata._functools
+# cleanup[2] removing importlib.metadata._itertools
+# cleanup[2] removing _bisect
+# cleanup[2] removing bisect
+# cleanup[2] removing _random
+# cleanup[2] removing random
+# cleanup[2] removing tempfile
+# cleanup[2] removing importlib.resources.abc
+# cleanup[2] removing importlib.resources._common
+# cleanup[2] removing importlib.resources._functional
+# cleanup[2] removing importlib.resources
+# cleanup[2] removing importlib.abc
+# cleanup[2] removing importlib.metadata
+# cleanup[2] removing pydantic.plugin._loader
+# cleanup[2] removing cmdop.models.base
+# cleanup[2] removing cmdop.models.agent
+# cleanup[2] removing cmdop.models.config
+# cleanup[2] removing cmdop.models.extract
+# cleanup[2] removing cmdop.models.files
+# cleanup[2] removing cmdop.models.terminal
+# cleanup[2] removing cmdop.models
+# destroy cmdop.models
+# destroy cmdop.models.base
+# destroy cmdop.models.agent
+# destroy cmdop.models.config
+# destroy cmdop.models.extract
+# destroy cmdop.models.files
+# destroy cmdop.models.terminal
+# cleanup[2] removing cmdop.exceptions
+# destroy cmdop.exceptions
+# cleanup[2] removing cmdop.services.base
+# destroy cmdop.services.base
+# cleanup[2] removing cmdop.services.agent.base
+# cleanup[2] removing cmdop.services.agent.async_
+# cleanup[2] removing concurrent
+# cleanup[2] removing _colorize
+# cleanup[2] removing traceback
+# cleanup[2] removing _string
+# cleanup[2] removing string
+# destroy string
+# cleanup[2] removing atexit
+# cleanup[2] removing logging
+# cleanup[2] removing concurrent.futures._base
+# cleanup[2] removing concurrent.futures
+# cleanup[2] removing _heapq
+# cleanup[2] removing heapq
+# cleanup[2] removing select
+# cleanup[2] removing selectors
+# cleanup[2] removing array
+# cleanup[2] removing socket
+# cleanup[2] removing _locale
+# cleanup[2] removing locale
+# cleanup[2] removing signal
+# cleanup[2] removing fcntl
+# cleanup[2] removing _posixsubprocess
+# cleanup[2] removing subprocess
+# cleanup[2] removing _ssl
+# cleanup[2] removing ssl
+# cleanup[2] removing asyncio.constants
+# cleanup[2] removing asyncio.coroutines
+# cleanup[2] removing asyncio.format_helpers
+# cleanup[2] removing asyncio.base_futures
+# cleanup[2] removing asyncio.exceptions
+# cleanup[2] removing asyncio.base_tasks
+# cleanup[2] removing _asyncio
+# cleanup[2] removing asyncio.events
+# cleanup[2] removing asyncio.futures
+# cleanup[2] removing asyncio.protocols
+# cleanup[2] removing asyncio.transports
+# cleanup[2] removing asyncio.log
+# cleanup[2] removing asyncio.sslproto
+# cleanup[2] removing asyncio.mixins
+# cleanup[2] removing asyncio.locks
+# cleanup[2] removing asyncio.queues
+# cleanup[2] removing asyncio.timeouts
+# cleanup[2] removing asyncio.tasks
+# cleanup[2] removing asyncio.staggered
+# cleanup[2] removing asyncio.trsock
+# cleanup[2] removing asyncio.base_events
+# cleanup[2] removing asyncio.runners
+# cleanup[2] removing asyncio.streams
+# cleanup[2] removing asyncio.subprocess
+# cleanup[2] removing asyncio.taskgroups
+# cleanup[2] removing asyncio.threads
+# cleanup[2] removing asyncio.base_subprocess
+# cleanup[2] removing asyncio.selector_events
+# cleanup[2] removing asyncio.unix_events
+# cleanup[2] removing asyncio
+# cleanup[2] removing cmdop.services._sync_wrapper
+# destroy cmdop.services._sync_wrapper
+# cleanup[2] removing cmdop.services.agent.sync
+# cleanup[2] removing cmdop.services.agent
+# destroy cmdop.services.agent
+# destroy cmdop.services.agent.base
+# destroy cmdop.services.agent.async_
+# destroy cmdop.services.agent.sync
+# cleanup[2] removing cmdop.services.browser.models
+# cleanup[2] removing cmdop.services.browser.js.core
+# cleanup[2] removing cmdop.services.browser.js.fetch
+# cleanup[2] removing cmdop.services.browser.js.scroll
+# cleanup[2] removing cmdop.services.browser.js.interaction
+# cleanup[2] removing cmdop.services.browser.js
+# cleanup[2] removing cmdop.services.browser.capabilities._base
+# cleanup[2] removing cmdop.services.browser.capabilities._helpers
+# cleanup[2] removing cmdop.services.browser.capabilities.scroll
+# cleanup[2] removing cmdop.services.browser.capabilities.input
+# cleanup[2] removing cmdop.services.browser.capabilities.timing
+# cleanup[2] removing bs4._typing
+# cleanup[2] removing soupsieve.__meta__
+# cleanup[2] removing soupsieve.util
+# cleanup[2] removing soupsieve.pretty
+# cleanup[2] removing soupsieve.css_types
+# cleanup[2] removing unicodedata
+# cleanup[2] removing soupsieve.css_match
+# cleanup[2] removing soupsieve.css_parser
+# cleanup[2] removing soupsieve
+# cleanup[2] removing bs4.css
+# cleanup[2] removing bs4._deprecation
+# cleanup[2] removing html.entities
+# cleanup[2] removing html
+# destroy html
+# cleanup[2] removing bs4.dammit
+# cleanup[2] removing bs4.formatter
+# cleanup[2] removing bs4._warnings
+# cleanup[2] removing bs4.filter
+# cleanup[2] removing bs4.element
+# cleanup[2] removing bs4.exceptions
+# cleanup[2] removing _markupbase
+# cleanup[2] removing html.parser
+# cleanup[2] removing bs4.builder._htmlparser
+# cleanup[2] removing bs4.builder
+# cleanup[2] removing bs4
+# cleanup[2] removing cmdop.services.browser.parsing
+# cleanup[2] removing cmdop.services.browser.capabilities.dom
+# cleanup[2] removing cmdop.services.browser.capabilities.fetch
+# cleanup[2] removing cmdop.services.browser.capabilities.network
+# cleanup[2] removing cmdop.services.browser.capabilities.visual
+# cleanup[2] removing cmdop.services.browser.capabilities
+# cleanup[2] removing cmdop.services.browser.session
+# cleanup[2] removing cmdop.services.browser.service._helpers
+# cleanup[2] removing cmdop.services.browser.service.sync
+# cleanup[2] removing cmdop.services.browser.service
+# cleanup[2] removing cmdop.services.browser.service.aio
+# cleanup[2] removing cmdop.services.browser
+# destroy cmdop.services.browser
+# destroy cmdop.services.browser.models
+# destroy cmdop.services.browser.js
+# destroy cmdop.services.browser.js.core
+# destroy cmdop.services.browser.js.fetch
+# destroy cmdop.services.browser.js.scroll
+# destroy cmdop.services.browser.js.interaction
+# destroy cmdop.services.browser.parsing
+# destroy cmdop.services.browser.capabilities
+# destroy cmdop.services.browser.capabilities._base
+# destroy cmdop.services.browser.capabilities._helpers
+# destroy cmdop.services.browser.capabilities.scroll
+# destroy cmdop.services.browser.capabilities.input
+# destroy cmdop.services.browser.capabilities.timing
+# destroy cmdop.services.browser.capabilities.dom
+# destroy cmdop.services.browser.capabilities.fetch
+# destroy cmdop.services.browser.capabilities.network
+# destroy cmdop.services.browser.capabilities.visual
+# destroy cmdop.services.browser.session
+# destroy cmdop.services.browser.service
+# destroy cmdop.services.browser.service._helpers
+# destroy cmdop.services.browser.service.sync
+# destroy cmdop.services.browser.service.aio
+# cleanup[2] removing rich._extension
+# cleanup[2] removing rich
+# destroy rich
+# cleanup[2] removing termios
+# cleanup[2] removing getpass
+# destroy getpass
+# cleanup[2] removing rich._null_file
+# cleanup[2] removing rich.errors
+# cleanup[2] removing _compat_pickle
+# cleanup[2] removing _pickle
+# cleanup[2] removing pickle
+# destroy pickle
+# cleanup[2] removing colorsys
+# destroy colorsys
+# cleanup[2] removing rich.color_triplet
+# cleanup[2] removing rich.palette
+# cleanup[2] removing rich._palettes
+# cleanup[2] removing rich.repr
+# cleanup[2] removing rich.terminal_theme
+# cleanup[2] removing rich.color
+# cleanup[2] removing rich.style
+# cleanup[2] removing rich.default_styles
+# cleanup[2] removing configparser
+# cleanup[2] removing rich.theme
+# cleanup[2] removing rich.themes
+# cleanup[2] removing rich._emoji_codes
+# cleanup[2] removing rich._emoji_replace
+# cleanup[2] removing rich._export_format
+# cleanup[2] removing rich._fileno
+# cleanup[2] removing rich._loop
+# cleanup[2] removing rich._pick
+# cleanup[2] removing rich._unicode_data._versions
+# cleanup[2] removing rich._unicode_data
+# cleanup[2] removing rich.cells
+# cleanup[2] removing rich._wrap
+# cleanup[2] removing rich.segment
+# cleanup[2] removing rich.jupyter
+# cleanup[2] removing rich.protocol
+# cleanup[2] removing rich.measure
+# cleanup[2] removing rich.constrain
+# cleanup[2] removing rich.align
+# cleanup[2] removing rich.containers
+# cleanup[2] removing rich.control
+# cleanup[2] removing rich.emoji
+# cleanup[2] removing rich.text
+# cleanup[2] removing rich._log_render
+# cleanup[2] removing rich.highlighter
+# cleanup[2] removing rich.markup
+# cleanup[2] removing rich.pager
+# cleanup[2] removing rich.abc
+# cleanup[2] removing rich.pretty
+# cleanup[2] removing rich.region
+# cleanup[2] removing rich.box
+# cleanup[2] removing rich.padding
+# cleanup[2] removing rich.panel
+# cleanup[2] removing rich._ratio
+# cleanup[2] removing rich.table
+# cleanup[2] removing rich.scope
+# cleanup[2] removing rich.screen
+# cleanup[2] removing rich.styled
+# cleanup[2] removing rich.console
+# cleanup[2] removing pygments
+# destroy pygments
+# cleanup[2] removing pygments.lexers._mapping
+# cleanup[2] removing pygments.modeline
+# cleanup[2] removing pygments.plugin
+# cleanup[2] removing pygments.util
+# cleanup[2] removing pygments.lexers
+# cleanup[2] removing pygments.token
+# cleanup[2] removing rich.columns
+# cleanup[2] removing pygments.filter
+# cleanup[2] removing pygments.filters
+# cleanup[2] removing pygments.regexopt
+# cleanup[2] removing pygments.lexer
+# cleanup[2] removing pygments.style
+# cleanup[2] removing pygments.styles._mapping
+# cleanup[2] removing pygments.styles
+# cleanup[2] removing rich.syntax
+# cleanup[2] removing rich.traceback
+# cleanup[2] removing rich.logging
+# cleanup[2] removing cmdop.logging
+# destroy cmdop.logging
+# cleanup[2] removing cmdop.services.download._config
+# destroy cmdop.services.download._config
+# cleanup[2] removing cmdop.services.download._models
+# destroy cmdop.services.download._models
+# destroy _sitebuiltins
+# destroy _datetime
+# destroy pydantic._internal._import_utils
+# destroy pydantic._internal._docs_extraction
+# destroy pydantic._internal._schema_gather
+# destroy pydantic._internal._generate_schema
+# destroy pydantic._internal._signature
+# destroy ipaddress
+# destroy pydantic.version
+# destroy pydantic.warnings
+# destroy pydantic._migration
+# destroy pydantic._internal
+# destroy pydantic.errors
+# destroy pydantic.aliases
+# destroy pydantic.config
+# destroy pydantic.plugin
+# destroy pydantic.annotated_handlers
+# destroy pydantic.functional_validators
+# destroy pydantic.json_schema
+# destroy pydantic.main
+# destroy pydantic.fields
+# destroy pydantic.plugin._schema_validator
+# destroy pydantic.plugin._loader
+# destroy zoneinfo._tzpath
+# destroy random
+# destroy _compat_pickle
+# destroy pygments.modeline
+# destroy pygments.plugin
+# destroy pygments.util
+# destroy pygments.token
+# destroy pygments.filter
+# destroy pygments.filters
+# destroy pygments.regexopt
+# destroy pygments.lexer
+# destroy pygments.style
+# destroy pygments.styles
+# cleanup[3] wiping rich.logging
+# cleanup[3] wiping rich.traceback
+# cleanup[3] wiping rich.syntax
+# cleanup[3] wiping pygments.styles._mapping
+# cleanup[3] wiping rich.columns
+# cleanup[3] wiping pygments.lexers
+# cleanup[3] wiping pygments.lexers._mapping
+# cleanup[3] wiping rich.console
+# cleanup[3] wiping rich.styled
+# cleanup[3] wiping rich.screen
+# cleanup[3] wiping rich.scope
+# cleanup[3] wiping rich.table
+# cleanup[3] wiping rich._ratio
+# cleanup[3] wiping rich.panel
+# cleanup[3] wiping rich.padding
+# cleanup[3] wiping rich.box
+# cleanup[3] wiping rich.region
+# cleanup[3] wiping rich.pretty
+# cleanup[3] wiping rich.abc
+# cleanup[3] wiping rich.pager
+# cleanup[3] wiping rich.markup
+# cleanup[3] wiping rich.highlighter
+# cleanup[3] wiping rich._log_render
+# cleanup[3] wiping rich.text
+# cleanup[3] wiping rich.emoji
+# cleanup[3] wiping rich.control
+# cleanup[3] wiping rich.containers
+# cleanup[3] wiping rich.align
+# cleanup[3] wiping rich.constrain
+# cleanup[3] wiping rich.measure
+# cleanup[3] wiping rich.protocol
+# cleanup[3] wiping rich.jupyter
+# cleanup[3] wiping rich.segment
+# cleanup[3] wiping rich._wrap
+# cleanup[3] wiping rich.cells
+# cleanup[3] wiping rich._unicode_data
+# destroy rich._unicode_data._versions
+# destroy bisect
+# cleanup[3] wiping rich._pick
+# cleanup[3] wiping rich._loop
+# cleanup[3] wiping rich._fileno
+# cleanup[3] wiping rich._export_format
+# cleanup[3] wiping rich._emoji_replace
+# cleanup[3] wiping rich._emoji_codes
+# cleanup[3] wiping rich.themes
+# cleanup[3] wiping rich.theme
+# destroy configparser
+# cleanup[3] wiping rich.default_styles
+# cleanup[3] wiping rich.style
+# cleanup[3] wiping rich.color
+# cleanup[3] wiping rich.terminal_theme
+# cleanup[3] wiping rich.repr
+# cleanup[3] wiping rich._palettes
+# cleanup[3] wiping rich.palette
+# cleanup[3] wiping rich.color_triplet
+# cleanup[3] wiping _pickle
+# cleanup[3] wiping rich.errors
+# cleanup[3] wiping rich._null_file
+# cleanup[3] wiping termios
+# cleanup[3] wiping rich._extension
+# cleanup[3] wiping bs4
+# destroy bs4._typing
+# destroy bs4._deprecation
+# destroy bs4._warnings
+# destroy bs4.css
+# destroy bs4.dammit
+# destroy bs4.formatter
+# destroy bs4.filter
+# destroy bs4.element
+# destroy bs4.exceptions
+# destroy bs4.builder
+# cleanup[3] wiping bs4.builder._htmlparser
+# cleanup[3] wiping html.parser
+# destroy _markupbase
+# cleanup[3] wiping html.entities
+# cleanup[3] wiping soupsieve
+# destroy soupsieve.__meta__
+# destroy soupsieve.pretty
+# destroy soupsieve.css_parser
+# cleanup[3] wiping soupsieve.css_match
+# destroy bs4
+# cleanup[3] wiping unicodedata
+# destroy unicodedata
+# cleanup[3] wiping soupsieve.css_types
+# cleanup[3] wiping soupsieve.util
+# cleanup[3] wiping asyncio
+# destroy asyncio.log
+# destroy asyncio.runners
+# destroy asyncio.subprocess
+# destroy asyncio.taskgroups
+# destroy asyncio.threads
+# destroy asyncio.unix_events
+# cleanup[3] wiping asyncio.selector_events
+# cleanup[3] wiping asyncio.base_subprocess
+# cleanup[3] wiping asyncio.streams
+# cleanup[3] wiping asyncio.base_events
+# destroy asyncio.sslproto
+# destroy asyncio.staggered
+# destroy asyncio.trsock
+# cleanup[3] wiping asyncio.tasks
+# destroy asyncio.base_tasks
+# destroy asyncio.queues
+# destroy asyncio.timeouts
+# cleanup[3] wiping asyncio.locks
+# cleanup[3] wiping asyncio.mixins
+# cleanup[3] wiping asyncio.transports
+# cleanup[3] wiping asyncio.protocols
+# cleanup[3] wiping asyncio.futures
+# destroy concurrent
+# destroy concurrent.futures
+# cleanup[3] wiping asyncio.events
+# cleanup[3] wiping _asyncio
+# cleanup[3] wiping asyncio.exceptions
+# cleanup[3] wiping asyncio.base_futures
+# destroy asyncio.format_helpers
+# cleanup[3] wiping asyncio.coroutines
+# cleanup[3] wiping asyncio.constants
+# cleanup[3] wiping ssl
+# cleanup[3] wiping _ssl
+# cleanup[3] wiping subprocess
+# destroy locale
+# cleanup[3] wiping _posixsubprocess
+# destroy _posixsubprocess
+# cleanup[3] wiping fcntl
+# destroy fcntl
+# cleanup[3] wiping signal
+# cleanup[3] wiping _locale
+# cleanup[3] wiping socket
+# cleanup[3] wiping array
+# cleanup[3] wiping selectors
+# cleanup[3] wiping select
+# cleanup[3] wiping heapq
+# cleanup[3] wiping _heapq
+# cleanup[3] wiping concurrent.futures._base
+# destroy logging
+# cleanup[3] wiping atexit
+# cleanup[3] wiping _string
+# cleanup[3] wiping traceback
+# destroy _colorize
+# cleanup[3] wiping importlib.metadata
+# destroy importlib.metadata._meta
+# destroy importlib.metadata._collections
+# destroy importlib.metadata._functools
+# destroy importlib.metadata._itertools
+# destroy json
+# destroy email
+# cleanup[3] wiping importlib.abc
+# cleanup[3] wiping importlib.resources
+# destroy importlib.resources._common
+# destroy importlib.resources._functional
+# destroy importlib.resources.abc
+# cleanup[3] wiping tempfile
+# cleanup[3] wiping _random
+# cleanup[3] wiping _bisect
+# cleanup[3] wiping zipfile
+# destroy zipfile._path
+# destroy shutil
+# destroy bz2
+# destroy lzma
+# cleanup[3] wiping zipfile._path.glob
+# cleanup[3] wiping _lzma
+# cleanup[3] wiping _bz2
+# cleanup[3] wiping _compression
+# cleanup[3] wiping zlib
+# cleanup[3] wiping importlib.util
+# cleanup[3] wiping importlib._abc
+# cleanup[3] wiping json.encoder
+# cleanup[3] wiping json.decoder
+# cleanup[3] wiping json.scanner
+# cleanup[3] wiping _json
+# cleanup[3] wiping pydantic.types
+# destroy pydantic._internal._validators
+# destroy base64
+# cleanup[3] wiping binascii
+# cleanup[3] wiping annotated_types
+# cleanup[3] wiping pydantic._internal._model_construction
+# cleanup[3] wiping pydantic._internal._known_annotated_metadata
+# cleanup[3] wiping pydantic._internal._discriminated_union
+# cleanup[3] wiping pydantic._internal._schema_generation_shared
+# cleanup[3] wiping pydantic._internal._core_metadata
+# cleanup[3] wiping _zoneinfo
+# cleanup[3] wiping zoneinfo._common
+# cleanup[3] wiping struct
+# cleanup[3] wiping _struct
+# cleanup[3] wiping sysconfig
+# cleanup[3] wiping threading
+# cleanup[3] wiping _uuid
+# cleanup[3] wiping pathlib
+# destroy pathlib._abc
+# destroy pathlib._local
+# cleanup[3] wiping grp
+# cleanup[3] wiping pwd
+# cleanup[3] wiping ntpath
+# cleanup[3] wiping fnmatch
+# cleanup[3] wiping pydantic._internal._mock_val_ser
+# cleanup[3] wiping pydantic._internal._fields
+# cleanup[3] wiping pydantic._internal._generics
+# cleanup[3] wiping pydantic._internal._forward_ref
+# cleanup[3] wiping contextvars
+# cleanup[3] wiping _contextvars
+# destroy _contextvars
+# cleanup[3] wiping pydantic._internal._decorators
+# cleanup[3] wiping pydantic._internal._utils
+# cleanup[3] wiping pydantic._internal._core_utils
+# cleanup[3] wiping pydantic._internal._config
+# cleanup[3] wiping pydantic._internal._internal_dataclass
+# cleanup[3] wiping pydantic._internal._repr
+# cleanup[3] wiping pydantic._internal._typing_extra
+# cleanup[3] wiping pydantic._internal._namespace_utils
+# cleanup[3] wiping typing_inspection.typing_objects
+# cleanup[3] wiping textwrap
+# cleanup[3] wiping dataclasses
+# destroy copy
+# cleanup[3] wiping pydantic_core
+# cleanup[3] wiping pydantic_core.core_schema
+# cleanup[3] wiping _decimal
+# cleanup[3] wiping numbers
+# cleanup[3] wiping pydantic_core._pydantic_core
+# cleanup[3] wiping datetime
+# cleanup[3] wiping typing_extensions
+# destroy keyword
+# cleanup[3] wiping _socket
+# cleanup[3] wiping inspect
+# destroy dis
+# destroy tokenize
+# destroy token
+# cleanup[3] wiping weakref
+# cleanup[3] wiping _tokenize
+# cleanup[3] wiping importlib.machinery
+# cleanup[3] wiping _opcode
+# cleanup[3] wiping ast
+# cleanup[3] wiping contextlib
+# cleanup[3] wiping importlib
+# destroy importlib._abc
+# destroy importlib.machinery
+# destroy importlib.util
+# destroy importlib.resources
+# destroy importlib.abc
+# destroy importlib.metadata
+# cleanup[3] wiping importlib._bootstrap_external
+# cleanup[3] wiping importlib._bootstrap
+# destroy _frozen_importlib_external
+# cleanup[3] wiping warnings
+# cleanup[3] wiping math
+# cleanup[3] wiping re
+# destroy re._constants
+# destroy re._casefix
+# destroy re._compiler
+# cleanup[3] wiping re._parser
+# cleanup[3] wiping _sre
+# cleanup[3] wiping enum
+# cleanup[3] wiping typing
+# destroy copyreg
+# cleanup[3] wiping _typing
+# cleanup[3] wiping types
+# cleanup[3] wiping functools
+# cleanup[3] wiping _functools
+# cleanup[3] wiping collections
+# cleanup[3] wiping _collections
+# cleanup[3] wiping reprlib
+# cleanup[3] wiping operator
+# cleanup[3] wiping _operator
+# cleanup[3] wiping itertools
+# cleanup[3] wiping collections.abc
+# cleanup[3] wiping linecache
+# cleanup[3] wiping os
+# cleanup[3] wiping os.path
+# destroy genericpath
+# cleanup[3] wiping posixpath
+# cleanup[3] wiping errno
+# cleanup[3] wiping _collections_abc
+# cleanup[3] wiping stat
+# cleanup[3] wiping _stat
+# cleanup[3] wiping io
+# cleanup[3] wiping abc
+# cleanup[3] wiping _abc
+# cleanup[3] wiping _signal
+# destroy _signal
+# cleanup[3] wiping encodings.utf_8
+# cleanup[3] wiping encodings
+# destroy encodings.aliases
+# destroy encodings.utf_8
+# cleanup[3] wiping codecs
+# cleanup[3] wiping _codecs
+# cleanup[3] wiping time
+# cleanup[3] wiping posix
+# cleanup[3] wiping marshal
+# destroy marshal
+# cleanup[3] wiping _io
+# cleanup[3] wiping _weakref
+# cleanup[3] wiping _warnings
+# cleanup[3] wiping _thread
+# cleanup[3] wiping _imp
+# destroy _imp
+# cleanup[3] wiping _frozen_importlib
+# cleanup[3] wiping sys
+# cleanup[3] wiping builtins
+# destroy sys.monitoring
+# destroy asyncio
+# destroy _asyncio
+# destroy _socket
+# destroy linecache
+# destroy reprlib
+# destroy asyncio.base_futures
+# destroy re._parser
+# destroy array
+# destroy encodings
+# destroy _collections_abc
+# destroy _locale
+# destroy _heapq
+# destroy heapq
+# destroy asyncio.mixins
+# destroy _typing
+# destroy ssl
+# destroy asyncio.locks
+# destroy contextvars
+# destroy enum
+# destroy asyncio.protocols
+# destroy asyncio.streams
+# destroy selectors
+# destroy signal
+# destroy socket
+# destroy subprocess
+# destroy asyncio.base_events
+# destroy asyncio.base_subprocess
+# destroy asyncio.constants
+# destroy asyncio.coroutines
+# destroy asyncio.events
+# destroy asyncio.exceptions
+# destroy asyncio.futures
+# destroy asyncio.selector_events
+# destroy asyncio.tasks
+# destroy asyncio.transports
+# destroy _opcode
+# destroy _tokenize
+# destroy pydantic._internal._core_metadata
+# destroy pydantic._internal._core_utils
+# destroy pydantic._internal._schema_generation_shared
+# destroy datetime
+# destroy pydantic._internal._discriminated_union
+# destroy pydantic._internal._known_annotated_metadata
+# destroy pydantic_core
+# destroy pydantic._internal._config
+# destroy pydantic._internal._forward_ref
+# destroy pydantic._internal._mock_val_ser
+# destroy pydantic._internal._model_construction
+# destroy pydantic._internal._namespace_utils
+# destroy _warnings
+# destroy annotated_types
+# destroy pydantic.types
+# destroy pydantic._internal._decorators
+# destroy pydantic._internal._fields
+# destroy pydantic._internal._generics
+# destroy pydantic._internal._typing_extra
+# destroy pydantic._internal._utils
+# destroy soupsieve
+# destroy concurrent.futures._base
+# destroy _ssl
+# destroy struct
+# destroy binascii
+# destroy _zoneinfo
+# destroy zoneinfo._common
+# destroy pydantic._internal._internal_dataclass
+# destroy bs4.builder._htmlparser
+# destroy abc
+# destroy tempfile
+# destroy importlib
+# destroy json.scanner
+# destroy json.decoder
+# destroy json.encoder
+# destroy codecs
+# destroy _json
+# destroy ast
+# destroy inspect
+# destroy textwrap
+# destroy typing
+# destroy typing_extensions
+# destroy pydantic_core.core_schema
+# destroy typing_inspection.typing_objects
+# destroy errno
+# destroy zlib
+# destroy _io
+# destroy _compression
+# destroy pathlib
+# destroy zipfile
+# destroy zipfile._path.glob
+# destroy rich._extension
+# destroy rich._null_file
+# destroy rich.errors
+# destroy rich.color_triplet
+# destroy rich.palette
+# destroy rich._palettes
+# destroy rich.repr
+# destroy rich.terminal_theme
+# destroy rich.color
+# destroy rich.style
+# destroy rich.default_styles
+# destroy rich.theme
+# destroy rich.themes
+# destroy rich._emoji_codes
+# destroy rich._emoji_replace
+# destroy rich._export_format
+# destroy rich._fileno
+# destroy rich._loop
+# destroy rich._pick
+# destroy rich._unicode_data
+# destroy rich.cells
+# destroy rich._wrap
+# destroy rich.segment
+# destroy rich.jupyter
+# destroy rich.protocol
+# destroy rich.measure
+# destroy rich.constrain
+# destroy rich.align
+# destroy rich.containers
+# destroy rich.control
+# destroy rich.emoji
+# destroy rich.text
+# destroy rich._log_render
+# destroy rich.highlighter
+# destroy rich.markup
+# destroy rich.pager
+# destroy rich.abc
+# destroy rich.pretty
+# destroy rich.region
+# destroy rich.box
+# destroy rich.padding
+# destroy rich.panel
+# destroy rich._ratio
+# destroy rich.table
+# destroy rich.scope
+# destroy rich.screen
+# destroy rich.styled
+# destroy rich.console
+# destroy rich.columns
+# destroy rich.syntax
+# destroy rich.traceback
+# destroy rich.logging
+# destroy termios
+# destroy html.entities
+# destroy html.parser
+# destroy pygments.lexers._mapping
+# destroy pygments.lexers
+# destroy pygments.lexers
+# destroy pydantic._internal._repr
+# destroy numbers
+# destroy sysconfig
+# destroy dataclasses
+# destroy types
+# destroy _bz2
+# destroy _lzma
+# destroy _pickle
+# destroy soupsieve.util
+# destroy soupsieve.css_match
+# destroy soupsieve.css_types
+# destroy _struct
+# destroy pygments.styles._mapping
+# clear sys.meta_path
+# clear sys.modules
+# destroy _frozen_importlib
+# destroy traceback
+# destroy weakref
+# destroy collections
+# destroy threading
+# destroy atexit
+# destroy time
+# destroy math
+# destroy _bisect
+# destroy _random
+# destroy _weakref
+# destroy _string
+# destroy select
+# destroy _codecs
+# destroy _thread
+# clear sys.audit hooks

@@ -1,0 +1,6 @@
+🦞 Starting OpenClaw gateway locally...
+⏳ Starting gateway (first run may take a moment to download)...
+⏳ Waiting for gateway to bind to port 18789................../start_agent.sh: line 32: 80319 Killed: 9               npm_config_cache=/tmp/npm_cache npx --yes openclaw gateway --port 18789 >> logs/gateway.log 2>&1
+
+❌ Gateway process died unexpectedly.
+Check logs/gateway.log for details.
